@@ -1,0 +1,17 @@
+name: talbotscatter-250
+services:
+  workbench:
+    build: .
+    image: talbotscatter:250
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${TALBOTSCATTER_HOST_PORT:-20650}:8080"
+    environment:
+      TALBOTSCATTER_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - study-library:/data
+volumes:
+  study-library:
+    name: ${TALBOTSCATTER_VOLUME:-talbotscatter-250-data}

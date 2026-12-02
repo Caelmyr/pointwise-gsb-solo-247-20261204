@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <title>TalbotScatter • Fringe workbench</title>
+  <link rel="stylesheet" href="/assets/bench.css">
+  <script src="/assets/bench.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/" aria-label="TalbotScatter home">
+      <span class="insignia" aria-hidden="true"><b></b><b></b><b></b><b></b></span>
+      <span>Talbot<span>Scatter</span><small>Phase-stepped imaging</small></span>
+    </a>
+    <div class="head-actions">
+      <button id="open-import" class="button quiet" type="button">Import study</button>
+      <button id="open-demo" class="button accent" type="button">Open teaching study</button>
+    </div>
+  </header>
+  <main class="instrument">
+    <aside class="rail" aria-label="Study functions">
+      <div class="rail-study">
+        <label for="capture-select">Study library</label>
+        <select id="capture-select"><option value="">Choose a study</option></select>
+        <span id="study-kind"></span>
+      </div>
+      <nav id="operation-nav" aria-label="Measurements"></nav>
+      <details class="rail-saved">
+        <summary>Saved measurements</summary>
+        <div id="saved-list"></div>
+      </details>
+    </aside>
+    <section class="main-view" aria-labelledby="work-title">
+      <div id="status-banner" class="status" role="status"></div>
+      <div class="work-heading">
+        <div>
+          <p class="small-title" id="work-context">Woven laminate</p>
+          <h1 id="work-title">Dark-field attenuation</h1>
+          <p id="work-hint">Map the logarithmic loss of relative fringe visibility.</p>
+        </div>
+        <div class="work-actions">
+          <button id="run" type="button" class="button accent" disabled>Run measurement</button>
+          <button id="save" type="button" class="button outline" disabled>Save</button>
+        </div>
+      </div>
+      <section id="input-panel" class="inputs" aria-label="Measurement settings" hidden>
+        <div id="controls"></div>
+        <details id="advanced">
+          <summary>Region and fit settings</summary>
+          <div id="advanced-controls"></div>
+        </details>
+      </section>
+      <div class="analysis-grid">
+        <section class="image-cabinet" aria-label="Native result viewer">
+          <div class="image-toolbar">
+            <label for="layer-select">Image layer</label>
+            <select id="layer-select" disabled>
+              <option value="scatter">Attenuation of relative visibility</option>
+            </select>
+            <button id="reset-view" type="button" disabled>Fit view</button>
+          </div>
+          <div id="image-stage" class="image-stage">
+            <img id="image-layer" class="wide" src="/api/demo-preview.png" alt="Synthetic teaching laminate dark-field image">
+            <span id="pixel-cursor" class="pixel-cursor" hidden></span>
+          </div>
+          <div class="image-footer">
+            <div>
+              <strong id="image-caption">Synthetic teaching preview</strong>
+              <span id="scale-text">Native grid • 146 × 98 pixels</span>
+            </div>
+            <div id="scale-bar" class="scale">
+              <i></i>
+              <span id="scale-min">−0.08</span>
+              <span id="scale-max">1.45</span>
+            </div>
+          </div>
+        </section>
+        <aside class="inspector" aria-labelledby="inspector-title">
+          <h2 id="inspector-title">Measurement</h2>
+          <div id="layer-stats" class="key-stats">
+            <p>Open the teaching study or import a phase-turn archive to start.</p>
+          </div>
+          <div id="point-readout" class="point-card" hidden></div>
+          <canvas id="phase-plot" width="450" height="238" role="img" aria-label="Recorded and fitted native phase trace" hidden></canvas>
+          <details id="receipt" hidden>
+            <summary>Measurement receipt</summary>
+            <div id="receipt-tables"></div>
+            <details>
+              <summary>Full metadata</summary>
+              <pre id="receipt-raw"></pre>
+            </details>
+          </details>
+        </aside>
+      </div>
+      <footer id="downloads" class="downloads" hidden aria-label="Measurement downloads">
+        <a id="download-original">Original ZIP</a>
+        <a id="download-source">Separate originals ZIP</a>
+        <a id="download-contact">Contact sheet</a>
+        <a id="download-report">Report CSV</a>
+        <a id="download-grid">Native grid CSV</a>
+        <a id="download-analysis">Analysis ZIP</a>
+        <a id="download-evidence" hidden>Evidence ZIP</a>
+        <button id="replay" class="text-button" type="button">Replay result</button>
+      </footer>
+    </section>
+  </main>
+  <dialog id="import-dialog">
+    <form id="import-form">
+      <h2>Import imaging data</h2>
+      <label for="import-mode">Archive format</label>
+      <select id="import-mode">
+        <option value="capture">Native capture</option>
+        <option value="source">Separate originals and masks</option>
+        <option value="archive">Saved result with evidence</option>
+      </select>
+      <label for="upload">ZIP file</label>
+      <input id="upload" type="file" accept=".zip,application/zip" required>
+      <p id="import-message" role="status"></p>
+      <div class="dialog-actions">
+        <button type="button" id="close-import" class="button outline">Close</button>
+        <button type="submit" class="button accent">Validate and import</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="save-dialog">
+    <form id="save-form">
+      <h2>Save measurement</h2>
+      <label for="saved-label">Result name</label>
+      <input id="saved-label" maxlength="95" required>
+      <label for="saved-notes">Notes</label>
+      <textarea id="saved-notes" maxlength="400" rows="3"></textarea>
+      <p id="save-message" role="status"></p>
+      <div class="dialog-actions">
+        <button type="button" id="close-save" class="button outline">Close</button>
+        <button type="submit" class="button accent">Save measurement</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
