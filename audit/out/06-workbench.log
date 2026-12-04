@@ -1,0 +1,40 @@
+notes lengths: 352 289 158 label len: 36
+substrate capture: cap-ff325b6d5c9ea3d84832c2a82cb3 new= False rev= substrate
+order result: run-940a0948507db7683522470118ad status= preview
+  report keys: ['acquisition_provenance', 'edge_scope', 'fit', 'gradient_projection_deg', 'horizontal', 'maximum_adjacent_edge_difference', 'native_grid', 'originals_used', 'point', 'point_horizontal', 'point_vertical', 'roi', 'turn', 'two_axis_supported_pixels', 'vertical']
+  horizontal: {'native_pixels_two_adjacent_edges': 3406, 'native_pixels_one_adjacent_edge': 216, 'disagreeing_two_edges': 0, 'under_step_agreement': {'maximum': 0.04096016660687596, 'mean': 0.008835182522630028, 'median': 0.007587493988566507, 'minimum': 5.487106932378083e-06, 'p95': 0.02163033188990582, 'rms': 0.01100237987683147}}
+  point: {'column': 99, 'row': 48, 'x_mm': 12.375, 'y_mm': 6.0} point_horizontal: {'converged_slope': -0.003083088605748685, 'left_or_upper': -0.004918055728648341, 'right_or_lower': -0.0012481214828490295, 'slope_support_code': 0}
+saved order finding: run-940a0948507db7683522470118ad saved saved_at= 2026-12-04T13:44:26+00:00
+downloaded evidence/analysis/report/receipt bytes: 455314 167893 4574 8398
+form a optic capture: cap-df7d78be59de8a0087a0c7b5b906 new= True rev= ring-form-a
+form b optic capture: cap-479c75a2c37f08966069932146cd new= True rev= ring-form-b
+form c optic capture: cap-47f7b3db150ab12d2b33b0976bb4 new= True rev= ring-form-c
+form d optic capture: cap-57bd8229c0f74e220f0952e1f2d9 new= True rev= ring-form-d
+form e optic capture: cap-3d2ad81bf4ec5a5b359d808aa13b new= True rev= ring-form-e
+form f optic capture: cap-06e20b05725e85514cb87ec75bab new= True rev= ring-form-f
+form-a result: run-c49803eb6089cc6f98477f53158c horiz disagree: 0 vert disagree: 0
+saved form-a receipt finding: run-c49803eb6089cc6f98477f53158c
+repeat result: run-da2714e71520165169a49342498b phase above_limit: 0 of None
+saved repeat finding: run-da2714e71520165169a49342498b
+
+Saved findings in library:
+ - run-da2714e71520165169a49342498b | repeat | 收件光学独立返照对比·substrate vs ring-form-a
+ - run-940a0948507db7683522470118ad | phase-gradient | 环形相位片制片单·底物Adjacent-phase-slopes·方案α
+ - run-c49803eb6089cc6f98477f53158c | phase-gradient | 收件核验·ring-form-a光学返照·Adjacent-phase-slopes
+Captures: 7
+
+IDS: {
+ "substrate_capture_id": "cap-ff325b6d5c9ea3d84832c2a82cb3",
+ "order_result_id": "run-940a0948507db7683522470118ad",
+ "order_saved_at": "2026-12-04T13:44:26+00:00",
+ "form_optic_capture_ids": {
+  "a": "cap-df7d78be59de8a0087a0c7b5b906",
+  "b": "cap-479c75a2c37f08966069932146cd",
+  "c": "cap-47f7b3db150ab12d2b33b0976bb4",
+  "d": "cap-57bd8229c0f74e220f0952e1f2d9",
+  "e": "cap-3d2ad81bf4ec5a5b359d808aa13b",
+  "f": "cap-06e20b05725e85514cb87ec75bab"
+ },
+ "form_a_result_id": "run-c49803eb6089cc6f98477f53158c",
+ "repeat_result_id": "run-da2714e71520165169a49342498b"
+}

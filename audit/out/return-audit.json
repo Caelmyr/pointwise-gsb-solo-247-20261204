@@ -1,0 +1,2192 @@
+{
+ "registration": {
+  "n_registrations": 201,
+  "n_edges": 201,
+  "center": [
+   72,
+   48
+  ],
+  "radius": 27,
+  "n_angles": 512,
+  "cut_cell": [
+   99,
+   48
+  ],
+  "duplicate_cut_regs": {
+   "99,48": [
+    0,
+    200
+   ]
+  }
+ },
+ "substrate": {
+  "loop_chain_cycles": 0.99993263589092,
+  "mask_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e",
+  "phase_sigma_median": 0.0010504777293975026
+ },
+ "forms": {
+  "a": {
+   "form": "a",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-a",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-a",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 0.0014704480648934926,
+     "rms_all": 0.0005249580141929965,
+     "max_abs_outside_concession": 0.0014417353661784205,
+     "max_abs_inside_concession": 0.0014704480648934926,
+     "max_abs_evidenced_original_cells": 0.0014704480648934926
+    },
+    "worst_cells": [
+     {
+      "reg": 174,
+      "col": 91,
+      "row": 28,
+      "theta_deg": 313.59375,
+      "err_rad": -0.0014704480648934926,
+      "concession": true,
+      "form_phase": -0.8119159518252986,
+      "sub_phase": -0.810445503760405
+     },
+     {
+      "reg": 5,
+      "col": 99,
+      "row": 53,
+      "theta_deg": 10.1953125,
+      "err_rad": -0.0014417353661784205,
+      "concession": false,
+      "form_phase": 0.18220061566630572,
+      "sub_phase": 0.18364235103248414
+     },
+     {
+      "reg": 111,
+      "col": 47,
+      "row": 39,
+      "theta_deg": 200.03906250000003,
+      "err_rad": -0.0012788384222051086,
+      "concession": false,
+      "form_phase": -2.7967942708452695,
+      "sub_phase": -2.7955154324230644
+     },
+     {
+      "reg": 0,
+      "col": 99,
+      "row": 48,
+      "theta_deg": 0.3515625,
+      "err_rad": 0.0012087286403064113,
+      "concession": false,
+      "form_phase": 0.0007854674599043596,
+      "sub_phase": -0.00042326118040199556
+     },
+     {
+      "reg": 200,
+      "col": 99,
+      "row": 48,
+      "theta_deg": 359.296875,
+      "err_rad": 0.0012087286403064113,
+      "concession": true,
+      "form_phase": 0.0007854674599043596,
+      "sub_phase": -0.00042326118040199556
+     },
+     {
+      "reg": 34,
+      "col": 85,
+      "row": 71,
+      "theta_deg": 60.46875,
+      "err_rad": 0.0011674258151721517,
+      "concession": false,
+      "form_phase": 1.0570895568033183,
+      "sub_phase": 1.055922130988146
+     },
+     {
+      "reg": 180,
+      "col": 94,
+      "row": 32,
+      "theta_deg": 324.14062500000006,
+      "err_rad": -0.0011144486344405458,
+      "concession": true,
+      "form_phase": -0.6293624820230489,
+      "sub_phase": -0.6282480333886082
+     },
+     {
+      "reg": 190,
+      "col": 98,
+      "row": 39,
+      "theta_deg": 341.015625,
+      "err_rad": -0.0011038046927653866,
+      "concession": true,
+      "form_phase": -0.3338011325863951,
+      "sub_phase": -0.3326973278936298
+     }
+    ],
+    "chain_winding_cycles": 1.0001250110288817,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-a",
+     "clock_actual_s": 1652.341,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 3752,
+    "height_code_minmax": [
+     1199,
+     1680
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.5,
+     838.5
+    ],
+    "n_edges_evidenced": 201,
+    "n_edges_missing_mask": 0,
+    "missing_edges": [],
+    "edges_over_100nm": [
+     {
+      "edge_index": 199,
+      "from": [
+       99,
+       47
+      ],
+      "to": [
+       99,
+       48
+      ],
+      "dh_nm": -238.0,
+      "abs_dh_nm": 238.0,
+      "closure": false,
+      "theta_from_deg": 357.89,
+      "theta_to_deg": 359.3,
+      "in_keyway_endpoint": true,
+      "in_concession_from": true
+     }
+    ],
+    "max_abs_edge_dh_nm": 238.0
+   }
+  },
+  "b": {
+   "form": "b",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-b",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-b",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 0.00152132476161837,
+     "rms_all": 0.0004375478851137156,
+     "max_abs_outside_concession": 0.00152132476161837,
+     "max_abs_inside_concession": 0.0013789589274169067,
+     "max_abs_evidenced_original_cells": 0.00152132476161837
+    },
+    "worst_cells": [
+     {
+      "reg": 112,
+      "col": 47,
+      "row": 38,
+      "theta_deg": 201.79687500000003,
+      "err_rad": -0.00152132476161837,
+      "concession": false,
+      "form_phase": -2.7619074692198233,
+      "sub_phase": -2.760386144458205
+     },
+     {
+      "reg": 175,
+      "col": 91,
+      "row": 29,
+      "theta_deg": 315.0,
+      "err_rad": 0.0013789589274169067,
+      "concession": true,
+      "form_phase": -0.7838111085035472,
+      "sub_phase": -0.785190067430964
+     },
+     {
+      "reg": 165,
+      "col": 85,
+      "row": 24,
+      "theta_deg": 298.4765625,
+      "err_rad": -0.0012334041712760424,
+      "concession": true,
+      "form_phase": -1.0750586430037279,
+      "sub_phase": -1.0738252388324516
+     },
+     {
+      "reg": 119,
+      "col": 50,
+      "row": 33,
+      "theta_deg": 214.1015625,
+      "err_rad": -0.0012097464673033187,
+      "concession": false,
+      "form_phase": -2.543414353134181,
+      "sub_phase": -2.5422046066668775
+     },
+     {
+      "reg": 43,
+      "col": 78,
+      "row": 74,
+      "theta_deg": 77.34375,
+      "err_rad": -0.0011899405506410332,
+      "concession": false,
+      "form_phase": 1.3436971533331148,
+      "sub_phase": 1.344887093883756
+     },
+     {
+      "reg": 31,
+      "col": 87,
+      "row": 70,
+      "theta_deg": 55.8984375,
+      "err_rad": -0.0011730328174546223,
+      "concession": false,
+      "form_phase": 0.9718967093226866,
+      "sub_phase": 0.9730697421401413
+     },
+     {
+      "reg": 161,
+      "col": 81,
+      "row": 23,
+      "theta_deg": 290.03906249999994,
+      "err_rad": -0.0009639169799040559,
+      "concession": true,
+      "form_phase": -1.2257199687638143,
+      "sub_phase": -1.2247560517839102
+     },
+     {
+      "reg": 58,
+      "col": 65,
+      "row": 74,
+      "theta_deg": 104.76562499999999,
+      "err_rad": -0.0009342966413274922,
+      "concession": false,
+      "form_phase": 1.8331388135189466,
+      "sub_phase": 1.8340731101602743
+     }
+    ],
+    "chain_winding_cycles": 0.9999174416578319,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-b",
+     "clock_actual_s": 1653.752,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 3752,
+    "height_code_minmax": [
+     1199,
+     1964
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.0,
+     980.5
+    ],
+    "n_edges_evidenced": 201,
+    "n_edges_missing_mask": 0,
+    "missing_edges": [],
+    "edges_over_100nm": [
+     {
+      "edge_index": 71,
+      "from": [
+       56,
+       69
+      ],
+      "to": [
+       55,
+       69
+      ],
+      "dh_nm": 241.5,
+      "abs_dh_nm": 241.5,
+      "closure": false,
+      "theta_from_deg": 127.27,
+      "theta_to_deg": 129.02,
+      "in_keyway_endpoint": false,
+      "in_concession_from": false
+     },
+     {
+      "edge_index": 117,
+      "from": [
+       49,
+       34
+      ],
+      "to": [
+       49,
+       33
+      ],
+      "dh_nm": -238.0,
+      "abs_dh_nm": 238.0,
+      "closure": false,
+      "theta_from_deg": 211.29,
+      "theta_to_deg": 213.05,
+      "in_keyway_endpoint": false,
+      "in_concession_from": false
+     },
+     {
+      "edge_index": 199,
+      "from": [
+       99,
+       47
+      ],
+      "to": [
+       99,
+       48
+      ],
+      "dh_nm": -238.0,
+      "abs_dh_nm": 238.0,
+      "closure": false,
+      "theta_from_deg": 357.89,
+      "theta_to_deg": 359.3,
+      "in_keyway_endpoint": true,
+      "in_concession_from": true
+     }
+    ],
+    "max_abs_edge_dh_nm": 241.5
+   }
+  },
+  "c": {
+   "form": "c",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-c",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-c",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 3.111865278141666,
+     "rms_all": 0.8082376900387093,
+     "max_abs_outside_concession": 0.001244292296694649,
+     "max_abs_inside_concession": 3.111865278141666,
+     "max_abs_evidenced_original_cells": 3.111865278141666
+    },
+    "worst_cells": [
+     {
+      "reg": 181,
+      "col": 94,
+      "row": 33,
+      "theta_deg": 325.8984375,
+      "err_rad": 3.111865278141666,
+      "concession": true,
+      "form_phase": 2.513465074626366,
+      "sub_phase": -0.5984002035153002
+     },
+     {
+      "reg": 180,
+      "col": 94,
+      "row": 32,
+      "theta_deg": 324.14062500000006,
+      "err_rad": -3.0145447710644184,
+      "concession": true,
+      "form_phase": 2.6403925027265593,
+      "sub_phase": -0.6282480333886082
+     },
+     {
+      "reg": 182,
+      "col": 95,
+      "row": 33,
+      "theta_deg": 326.953125,
+      "err_rad": 3.0046924522604694,
+      "concession": true,
+      "form_phase": 2.4272056837035736,
+      "sub_phase": -0.5774867685568961
+     },
+     {
+      "reg": 179,
+      "col": 93,
+      "row": 32,
+      "theta_deg": 322.734375,
+      "err_rad": -2.897722131643601,
+      "concession": true,
+      "form_phase": 2.7348120479073432,
+      "sub_phase": -0.650651127628642
+     },
+     {
+      "reg": 183,
+      "col": 95,
+      "row": 34,
+      "theta_deg": 328.71093749999994,
+      "err_rad": 2.8436127382253664,
+      "concession": true,
+      "form_phase": 2.296752457175275,
+      "sub_phase": -0.5468602810500913
+     },
+     {
+      "reg": 178,
+      "col": 93,
+      "row": 31,
+      "theta_deg": 320.97656249999994,
+      "err_rad": -2.7444776148332144,
+      "concession": true,
+      "form_phase": 2.8584880579029592,
+      "sub_phase": -0.6802196344434126
+     },
+     {
+      "reg": 184,
+      "col": 95,
+      "row": 35,
+      "theta_deg": 330.46875,
+      "err_rad": 2.6751342254864756,
+      "concession": true,
+      "form_phase": 2.160742105375203,
+      "sub_phase": -0.5143921201112722
+     },
+     {
+      "reg": 185,
+      "col": 96,
+      "row": 35,
+      "theta_deg": 331.5234375,
+      "err_rad": 2.5807833857707827,
+      "concession": true,
+      "form_phase": 2.0846547594148763,
+      "sub_phase": -0.49612862635590677
+     }
+    ],
+    "chain_winding_cycles": -2.9703361737700788e-05,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-c",
+     "clock_actual_s": 1655.163,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 3752,
+    "height_code_minmax": [
+     1199,
+     1680
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.0,
+     793.5
+    ],
+    "n_edges_evidenced": 201,
+    "n_edges_missing_mask": 0,
+    "missing_edges": [],
+    "edges_over_100nm": [],
+    "max_abs_edge_dh_nm": 8.5
+   }
+  },
+  "d": {
+   "form": "d",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-d",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-d",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 3.1116810216289013,
+     "rms_all": 0.8082471981463651,
+     "max_abs_outside_concession": 0.0014009737353610774,
+     "max_abs_inside_concession": 3.1116810216289013,
+     "max_abs_evidenced_original_cells": 3.1116810216289013
+    },
+    "worst_cells": [
+     {
+      "reg": 181,
+      "col": 94,
+      "row": 33,
+      "theta_deg": 325.8984375,
+      "err_rad": 3.1116810216289013,
+      "concession": true,
+      "form_phase": 2.513280818113601,
+      "sub_phase": -0.5984002035153002
+     },
+     {
+      "reg": 180,
+      "col": 94,
+      "row": 32,
+      "theta_deg": 324.14062500000006,
+      "err_rad": -3.014524932894026,
+      "concession": true,
+      "form_phase": 2.640412340896952,
+      "sub_phase": -0.6282480333886082
+     },
+     {
+      "reg": 182,
+      "col": 95,
+      "row": 33,
+      "theta_deg": 326.953125,
+      "err_rad": 3.004682262949671,
+      "concession": true,
+      "form_phase": 2.4271954943927745,
+      "sub_phase": -0.5774867685568961
+     },
+     {
+      "reg": 179,
+      "col": 93,
+      "row": 32,
+      "theta_deg": 322.734375,
+      "err_rad": -2.8977139676928614,
+      "concession": true,
+      "form_phase": 2.734820211858083,
+      "sub_phase": -0.650651127628642
+     },
+     {
+      "reg": 183,
+      "col": 95,
+      "row": 34,
+      "theta_deg": 328.71093749999994,
+      "err_rad": 2.8435086115131076,
+      "concession": true,
+      "form_phase": 2.2966483304630163,
+      "sub_phase": -0.5468602810500913
+     },
+     {
+      "reg": 178,
+      "col": 93,
+      "row": 31,
+      "theta_deg": 320.97656249999994,
+      "err_rad": -2.744977207846169,
+      "concession": true,
+      "form_phase": 2.857988464890005,
+      "sub_phase": -0.6802196344434126
+     },
+     {
+      "reg": 184,
+      "col": 95,
+      "row": 35,
+      "theta_deg": 330.46875,
+      "err_rad": 2.675063636058165,
+      "concession": true,
+      "form_phase": 2.1606715159468926,
+      "sub_phase": -0.5143921201112722
+     },
+     {
+      "reg": 185,
+      "col": 96,
+      "row": 35,
+      "theta_deg": 331.5234375,
+      "err_rad": 2.580866104644702,
+      "concession": true,
+      "form_phase": 2.0847374782887953,
+      "sub_phase": -0.49612862635590677
+     }
+    ],
+    "chain_winding_cycles": 2.7097509642934227e-05,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-d",
+     "clock_actual_s": 1656.574,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 3752,
+    "height_code_minmax": [
+     1199,
+     1875
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.0,
+     936.0
+    ],
+    "n_edges_evidenced": 201,
+    "n_edges_missing_mask": 0,
+    "missing_edges": [],
+    "edges_over_100nm": [
+     {
+      "edge_index": 61,
+      "from": [
+       63,
+       73
+      ],
+      "to": [
+       62,
+       73
+      ],
+      "dh_nm": 241.0,
+      "abs_dh_nm": 241.0,
+      "closure": false,
+      "theta_from_deg": 110.04,
+      "theta_to_deg": 111.8,
+      "in_keyway_endpoint": false,
+      "in_concession_from": false
+     },
+     {
+      "edge_index": 80,
+      "from": [
+       50,
+       64
+      ],
+      "to": [
+       50,
+       63
+      ],
+      "dh_nm": -239.0,
+      "abs_dh_nm": 239.0,
+      "closure": false,
+      "theta_from_deg": 144.14,
+      "theta_to_deg": 145.9,
+      "in_keyway_endpoint": false,
+      "in_concession_from": false
+     }
+    ],
+    "max_abs_edge_dh_nm": 241.0
+   }
+  },
+  "e": {
+   "form": "e",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-e",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-e",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 0.001421495561243713,
+     "rms_all": 0.00044190246438191247,
+     "max_abs_outside_concession": 0.0014052378524533893,
+     "max_abs_inside_concession": 0.001421495561243713,
+     "max_abs_evidenced_original_cells": 0.001421495561243713
+    },
+    "worst_cells": [
+     {
+      "reg": 189,
+      "col": 97,
+      "row": 39,
+      "theta_deg": 339.9609375,
+      "err_rad": 0.001421495561243713,
+      "concession": true,
+      "form_phase": -0.3446243896535605,
+      "sub_phase": -0.3460458852148044
+     },
+     {
+      "reg": 11,
+      "col": 97,
+      "row": 57,
+      "theta_deg": 20.039062500000004,
+      "err_rad": 0.0014052378524533893,
+      "concession": false,
+      "form_phase": 0.34628310829609843,
+      "sub_phase": 0.34487787044364526
+     },
+     {
+      "reg": 119,
+      "col": 50,
+      "row": 33,
+      "theta_deg": 214.1015625,
+      "err_rad": -0.0011648129288834852,
+      "concession": false,
+      "form_phase": -2.543369419595761,
+      "sub_phase": -2.5422046066668775
+     },
+     {
+      "reg": 14,
+      "col": 96,
+      "row": 60,
+      "theta_deg": 26.3671875,
+      "err_rad": -0.0011598177089262585,
+      "concession": false,
+      "form_phase": 0.4632710434469255,
+      "sub_phase": 0.4644308611558519
+     },
+     {
+      "reg": 40,
+      "col": 81,
+      "row": 74,
+      "theta_deg": 71.015625,
+      "err_rad": -0.001043092424647174,
+      "concession": false,
+      "form_phase": 1.236784826019154,
+      "sub_phase": 1.2378279184438012
+     },
+     {
+      "reg": 194,
+      "col": 98,
+      "row": 43,
+      "theta_deg": 348.75,
+      "err_rad": 0.0010108263594652556,
+      "concession": true,
+      "form_phase": -0.1894381465674419,
+      "sub_phase": -0.19044897292690735
+     },
+     {
+      "reg": 142,
+      "col": 65,
+      "row": 22,
+      "theta_deg": 255.23437500000003,
+      "err_rad": -0.0010007391285080658,
+      "concession": false,
+      "form_phase": -1.8343802710932733,
+      "sub_phase": -1.833379531964765
+     },
+     {
+      "reg": 43,
+      "col": 78,
+      "row": 74,
+      "theta_deg": 77.34375,
+      "err_rad": -0.0009519994711588708,
+      "concession": false,
+      "form_phase": 1.343935094412597,
+      "sub_phase": 1.344887093883756
+     }
+    ],
+    "chain_winding_cycles": 1.0000304992211357,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-e",
+     "clock_actual_s": 1657.9850000000001,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 2773,
+    "height_code_minmax": [
+     1199,
+     1964
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.5,
+     838.5
+    ],
+    "n_edges_evidenced": 145,
+    "n_edges_missing_mask": 56,
+    "missing_edges": [
+     {
+      "edge_index": 67,
+      "from": [
+       58,
+       71
+      ],
+      "to": [
+       57,
+       71
+      ],
+      "closure": false,
+      "theta_deg": 121.28906249999999
+     },
+     {
+      "edge_index": 68,
+      "from": [
+       57,
+       71
+      ],
+      "to": [
+       57,
+       70
+      ],
+      "closure": false,
+      "theta_deg": 123.04687499999999
+     },
+     {
+      "edge_index": 69,
+      "from": [
+       57,
+       70
+      ],
+      "to": [
+       56,
+       70
+      ],
+      "closure": false,
+      "theta_deg": 124.1015625
+     },
+     {
+      "edge_index": 70,
+      "from": [
+       56,
+       70
+      ],
+      "to": [
+       56,
+       69
+      ],
+      "closure": false,
+      "theta_deg": 125.859375
+     },
+     {
+      "edge_index": 71,
+      "from": [
+       56,
+       69
+      ],
+      "to": [
+       55,
+       69
+      ],
+      "closure": false,
+      "theta_deg": 127.265625
+     },
+     {
+      "edge_index": 72,
+      "from": [
+       55,
+       69
+      ],
+      "to": [
+       54,
+       68
+      ],
+      "closure": false,
+      "theta_deg": 129.02343749999997
+     },
+     {
+      "edge_index": 73,
+      "from": [
+       54,
+       68
+      ],
+      "to": [
+       53,
+       68
+      ],
+      "closure": false,
+      "theta_deg": 131.8359375
+     },
+     {
+      "edge_index": 74,
+      "from": [
+       53,
+       68
+      ],
+      "to": [
+       53,
+       67
+      ],
+      "closure": false,
+      "theta_deg": 133.59375
+     },
+     {
+      "edge_index": 75,
+      "from": [
+       53,
+       67
+      ],
+      "to": [
+       52,
+       67
+      ],
+      "closure": false,
+      "theta_deg": 135.00000000000003
+     },
+     {
+      "edge_index": 76,
+      "from": [
+       52,
+       67
+      ],
+      "to": [
+       52,
+       66
+      ],
+      "closure": false,
+      "theta_deg": 136.40625
+     },
+     {
+      "edge_index": 77,
+      "from": [
+       52,
+       66
+      ],
+      "to": [
+       51,
+       65
+      ],
+      "closure": false,
+      "theta_deg": 138.1640625
+     },
+     {
+      "edge_index": 78,
+      "from": [
+       51,
+       65
+      ],
+      "to": [
+       51,
+       64
+      ],
+      "closure": false,
+      "theta_deg": 140.9765625
+     },
+     {
+      "edge_index": 79,
+      "from": [
+       51,
+       64
+      ],
+      "to": [
+       50,
+       64
+      ],
+      "closure": false,
+      "theta_deg": 142.734375
+     },
+     {
+      "edge_index": 80,
+      "from": [
+       50,
+       64
+      ],
+      "to": [
+       50,
+       63
+      ],
+      "closure": false,
+      "theta_deg": 144.140625
+     },
+     {
+      "edge_index": 81,
+      "from": [
+       50,
+       63
+      ],
+      "to": [
+       49,
+       63
+      ],
+      "closure": false,
+      "theta_deg": 145.8984375
+     },
+     {
+      "edge_index": 82,
+      "from": [
+       49,
+       63
+      ],
+      "to": [
+       49,
+       62
+      ],
+      "closure": false,
+      "theta_deg": 146.953125
+     },
+     {
+      "edge_index": 83,
+      "from": [
+       49,
+       62
+      ],
+      "to": [
+       49,
+       61
+      ],
+      "closure": false,
+      "theta_deg": 148.7109375
+     },
+     {
+      "edge_index": 84,
+      "from": [
+       49,
+       61
+      ],
+      "to": [
+       48,
+       61
+      ],
+      "closure": false,
+      "theta_deg": 150.46875
+     },
+     {
+      "edge_index": 85,
+      "from": [
+       48,
+       61
+      ],
+      "to": [
+       48,
+       60
+      ],
+      "closure": false,
+      "theta_deg": 151.5234375
+     },
+     {
+      "edge_index": 86,
+      "from": [
+       48,
+       60
+      ],
+      "to": [
+       47,
+       59
+      ],
+      "closure": false,
+      "theta_deg": 153.6328125
+     },
+     {
+      "edge_index": 87,
+      "from": [
+       47,
+       59
+      ],
+      "to": [
+       47,
+       58
+      ],
+      "closure": false,
+      "theta_deg": 156.09375
+     },
+     {
+      "edge_index": 88,
+      "from": [
+       47,
+       58
+      ],
+      "to": [
+       47,
+       57
+      ],
+      "closure": false,
+      "theta_deg": 158.20312500000003
+     },
+     {
+      "edge_index": 89,
+      "from": [
+       47,
+       57
+      ],
+      "to": [
+       46,
+       57
+      ],
+      "closure": false,
+      "theta_deg": 159.96093749999997
+     },
+     {
+      "edge_index": 90,
+      "from": [
+       46,
+       57
+      ],
+      "to": [
+       46,
+       56
+      ],
+      "closure": false,
+      "theta_deg": 161.015625
+     },
+     {
+      "edge_index": 91,
+      "from": [
+       46,
+       56
+      ],
+      "to": [
+       46,
+       55
+      ],
+      "closure": false,
+      "theta_deg": 162.7734375
+     },
+     {
+      "edge_index": 92,
+      "from": [
+       46,
+       55
+      ],
+      "to": [
+       46,
+       54
+      ],
+      "closure": false,
+      "theta_deg": 165.234375
+     },
+     {
+      "edge_index": 93,
+      "from": [
+       46,
+       54
+      ],
+      "to": [
+       46,
+       53
+      ],
+      "closure": false,
+      "theta_deg": 167.34375
+     },
+     {
+      "edge_index": 94,
+      "from": [
+       46,
+       53
+      ],
+      "to": [
+       45,
+       53
+      ],
+      "closure": false,
+      "theta_deg": 168.75
+     },
+     {
+      "edge_index": 95,
+      "from": [
+       45,
+       53
+      ],
+      "to": [
+       45,
+       52
+      ],
+      "closure": false,
+      "theta_deg": 169.8046875
+     },
+     {
+      "edge_index": 96,
+      "from": [
+       45,
+       52
+      ],
+      "to": [
+       45,
+       51
+      ],
+      "closure": false,
+      "theta_deg": 171.5625
+     },
+     {
+      "edge_index": 97,
+      "from": [
+       45,
+       51
+      ],
+      "to": [
+       45,
+       50
+      ],
+      "closure": false,
+      "theta_deg": 173.67187500000003
+     },
+     {
+      "edge_index": 98,
+      "from": [
+       45,
+       50
+      ],
+      "to": [
+       45,
+       49
+      ],
+      "closure": false,
+      "theta_deg": 175.78125
+     },
+     {
+      "edge_index": 99,
+      "from": [
+       45,
+       49
+      ],
+      "to": [
+       45,
+       48
+      ],
+      "closure": false,
+      "theta_deg": 177.89062499999997
+     },
+     {
+      "edge_index": 100,
+      "from": [
+       45,
+       48
+      ],
+      "to": [
+       45,
+       47
+      ],
+      "closure": false,
+      "theta_deg": 180.0
+     },
+     {
+      "edge_index": 101,
+      "from": [
+       45,
+       47
+      ],
+      "to": [
+       45,
+       46
+      ],
+      "closure": false,
+      "theta_deg": 182.109375
+     },
+     {
+      "edge_index": 102,
+      "from": [
+       45,
+       46
+      ],
+      "to": [
+       45,
+       45
+      ],
+      "closure": false,
+      "theta_deg": 184.21875
+     },
+     {
+      "edge_index": 103,
+      "from": [
+       45,
+       45
+      ],
+      "to": [
+       45,
+       44
+      ],
+      "closure": false,
+      "theta_deg": 186.32812500000003
+     },
+     {
+      "edge_index": 104,
+      "from": [
+       45,
+       44
+      ],
+      "to": [
+       45,
+       43
+      ],
+      "closure": false,
+      "theta_deg": 188.4375
+     },
+     {
+      "edge_index": 105,
+      "from": [
+       45,
+       43
+      ],
+      "to": [
+       46,
+       43
+      ],
+      "closure": false,
+      "theta_deg": 190.1953125
+     },
+     {
+      "edge_index": 106,
+      "from": [
+       46,
+       43
+      ],
+      "to": [
+       46,
+       42
+      ],
+      "closure": false,
+      "theta_deg": 191.25
+     },
+     {
+      "edge_index": 107,
+      "from": [
+       46,
+       42
+      ],
+      "to": [
+       46,
+       41
+      ],
+      "closure": false,
+      "theta_deg": 192.65625
+     },
+     {
+      "edge_index": 108,
+      "from": [
+       46,
+       41
+      ],
+      "to": [
+       46,
+       40
+      ],
+      "closure": false,
+      "theta_deg": 194.765625
+     },
+     {
+      "edge_index": 109,
+      "from": [
+       46,
+       40
+      ],
+      "to": [
+       46,
+       39
+      ],
+      "closure": false,
+      "theta_deg": 197.2265625
+     },
+     {
+      "edge_index": 110,
+      "from": [
+       46,
+       39
+      ],
+      "to": [
+       47,
+       39
+      ],
+      "closure": false,
+      "theta_deg": 198.984375
+     },
+     {
+      "edge_index": 111,
+      "from": [
+       47,
+       39
+      ],
+      "to": [
+       47,
+       38
+      ],
+      "closure": false,
+      "theta_deg": 200.03906250000003
+     },
+     {
+      "edge_index": 112,
+      "from": [
+       47,
+       38
+      ],
+      "to": [
+       47,
+       37
+      ],
+      "closure": false,
+      "theta_deg": 201.79687500000003
+     },
+     {
+      "edge_index": 113,
+      "from": [
+       47,
+       37
+      ],
+      "to": [
+       48,
+       36
+      ],
+      "closure": false,
+      "theta_deg": 203.90625
+     },
+     {
+      "edge_index": 114,
+      "from": [
+       48,
+       36
+      ],
+      "to": [
+       48,
+       35
+      ],
+      "closure": false,
+      "theta_deg": 206.36718750000003
+     },
+     {
+      "edge_index": 115,
+      "from": [
+       48,
+       35
+      ],
+      "to": [
+       49,
+       35
+      ],
+      "closure": false,
+      "theta_deg": 208.4765625
+     },
+     {
+      "edge_index": 116,
+      "from": [
+       49,
+       35
+      ],
+      "to": [
+       49,
+       34
+      ],
+      "closure": false,
+      "theta_deg": 209.53125
+     },
+     {
+      "edge_index": 117,
+      "from": [
+       49,
+       34
+      ],
+      "to": [
+       49,
+       33
+      ],
+      "closure": false,
+      "theta_deg": 211.28906249999997
+     },
+     {
+      "edge_index": 118,
+      "from": [
+       49,
+       33
+      ],
+      "to": [
+       50,
+       33
+      ],
+      "closure": false,
+      "theta_deg": 213.046875
+     },
+     {
+      "edge_index": 119,
+      "from": [
+       50,
+       33
+      ],
+      "to": [
+       50,
+       32
+      ],
+      "closure": false,
+      "theta_deg": 214.1015625
+     },
+     {
+      "edge_index": 120,
+      "from": [
+       50,
+       32
+      ],
+      "to": [
+       51,
+       32
+      ],
+      "closure": false,
+      "theta_deg": 215.859375
+     },
+     {
+      "edge_index": 121,
+      "from": [
+       51,
+       32
+      ],
+      "to": [
+       51,
+       31
+      ],
+      "closure": false,
+      "theta_deg": 217.265625
+     },
+     {
+      "edge_index": 122,
+      "from": [
+       51,
+       31
+      ],
+      "to": [
+       52,
+       30
+      ],
+      "closure": false,
+      "theta_deg": 219.02343749999997
+     }
+    ],
+    "edges_over_100nm": [
+     {
+      "edge_index": 199,
+      "from": [
+       99,
+       47
+      ],
+      "to": [
+       99,
+       48
+      ],
+      "dh_nm": -238.0,
+      "abs_dh_nm": 238.0,
+      "closure": false,
+      "theta_from_deg": 357.89,
+      "theta_to_deg": 359.3,
+      "in_keyway_endpoint": true,
+      "in_concession_from": true
+     }
+    ],
+    "max_abs_edge_dh_nm": 238.0
+   }
+  },
+  "f": {
+   "form": "f",
+   "optic": {
+    "title": "Synthetic annular wavefront ring-form-f",
+    "specimen_id": "annular-phase-plate",
+    "revision": "ring-form-f",
+    "grid": {
+     "datum_id": "annular-datum-2",
+     "detector_id": "optic-head-38",
+     "height": 98,
+     "origin_mm": [
+      0,
+      0
+     ],
+     "pitch_mm": 0.125,
+     "width": 146
+    },
+    "frames_sha_match_manifest": true,
+    "n_valid_ring": 201,
+    "ring_circular_error_rad": {
+     "max_abs_all": 3.1114788452984783,
+     "rms_all": 0.8082554220971878,
+     "max_abs_outside_concession": 0.0011162889264721976,
+     "max_abs_inside_concession": 3.1114788452984783,
+     "max_abs_evidenced_original_cells": 3.1114788452984783
+    },
+    "worst_cells": [
+     {
+      "reg": 181,
+      "col": 94,
+      "row": 33,
+      "theta_deg": 325.8984375,
+      "err_rad": 3.1114788452984783,
+      "concession": true,
+      "form_phase": 2.513078641783178,
+      "sub_phase": -0.5984002035153002
+     },
+     {
+      "reg": 180,
+      "col": 94,
+      "row": 32,
+      "theta_deg": 324.14062500000006,
+      "err_rad": -3.014414943169836,
+      "concession": true,
+      "form_phase": 2.6405223306211423,
+      "sub_phase": -0.6282480333886082
+     },
+     {
+      "reg": 182,
+      "col": 95,
+      "row": 33,
+      "theta_deg": 326.953125,
+      "err_rad": 3.0051172016917906,
+      "concession": true,
+      "form_phase": 2.4276304331348943,
+      "sub_phase": -0.5774867685568961
+     },
+     {
+      "reg": 179,
+      "col": 93,
+      "row": 32,
+      "theta_deg": 322.734375,
+      "err_rad": -2.897726467573918,
+      "concession": true,
+      "form_phase": 2.7348077119770267,
+      "sub_phase": -0.650651127628642
+     },
+     {
+      "reg": 183,
+      "col": 95,
+      "row": 34,
+      "theta_deg": 328.71093749999994,
+      "err_rad": 2.8438191627699787,
+      "concession": true,
+      "form_phase": 2.296958881719888,
+      "sub_phase": -0.5468602810500913
+     },
+     {
+      "reg": 178,
+      "col": 93,
+      "row": 31,
+      "theta_deg": 320.97656249999994,
+      "err_rad": -2.7442923626172675,
+      "concession": true,
+      "form_phase": 2.858673310118906,
+      "sub_phase": -0.6802196344434126
+     },
+     {
+      "reg": 184,
+      "col": 95,
+      "row": 35,
+      "theta_deg": 330.46875,
+      "err_rad": 2.6746831861853124,
+      "concession": true,
+      "form_phase": 2.1602910660740404,
+      "sub_phase": -0.5143921201112722
+     },
+     {
+      "reg": 185,
+      "col": 96,
+      "row": 35,
+      "theta_deg": 331.5234375,
+      "err_rad": 2.581393334275722,
+      "concession": true,
+      "form_phase": 2.0852647079198148,
+      "sub_phase": -0.49612862635590677
+     }
+    ],
+    "chain_winding_cycles": -4.940948108773639e-05,
+    "phase_flag_counts": {
+     "0": 201
+    }
+   },
+   "profile": {
+    "source": {
+     "format": "independent-contact-profilometer-v1",
+     "workpiece": "ring-form-f",
+     "clock_actual_s": 1659.3960000000002,
+     "datum_id": "annular-datum-2",
+     "pitch_mm": 0.125,
+     "registered_rotation_deg": 0
+    },
+    "calibration": {
+     "code_600_median": 1200.0,
+     "code_840_median": 1680.0,
+     "n_600": 64,
+     "n_840": 64,
+     "block1_maskmed": true,
+     "block2_maskmed": true,
+     "slope_nm_per_code": 0.5,
+     "intercept_nm": 0.0,
+     "h600_check_nm": 600.0,
+     "h840_check_nm": 840.0
+    },
+    "mask_pixels": 3225,
+    "height_code_minmax": [
+     1199,
+     1875
+    ],
+    "ring_height_nm_range_evidenced": [
+     600.0,
+     793.5
+    ],
+    "n_edges_evidenced": 170,
+    "n_edges_missing_mask": 31,
+    "missing_edges": [
+     {
+      "edge_index": 56,
+      "from": [
+       67,
+       74
+      ],
+      "to": [
+       66,
+       74
+      ],
+      "closure": false,
+      "theta_deg": 101.25
+     },
+     {
+      "edge_index": 57,
+      "from": [
+       66,
+       74
+      ],
+      "to": [
+       65,
+       74
+      ],
+      "closure": false,
+      "theta_deg": 102.65625000000001
+     },
+     {
+      "edge_index": 58,
+      "from": [
+       65,
+       74
+      ],
+      "to": [
+       64,
+       74
+      ],
+      "closure": false,
+      "theta_deg": 104.76562499999999
+     },
+     {
+      "edge_index": 59,
+      "from": [
+       64,
+       74
+      ],
+      "to": [
+       63,
+       74
+      ],
+      "closure": false,
+      "theta_deg": 107.22656249999999
+     },
+     {
+      "edge_index": 60,
+      "from": [
+       63,
+       74
+      ],
+      "to": [
+       63,
+       73
+      ],
+      "closure": false,
+      "theta_deg": 108.984375
+     },
+     {
+      "edge_index": 61,
+      "from": [
+       63,
+       73
+      ],
+      "to": [
+       62,
+       73
+      ],
+      "closure": false,
+      "theta_deg": 110.0390625
+     },
+     {
+      "edge_index": 62,
+      "from": [
+       62,
+       73
+      ],
+      "to": [
+       61,
+       73
+      ],
+      "closure": false,
+      "theta_deg": 111.796875
+     },
+     {
+      "edge_index": 63,
+      "from": [
+       61,
+       73
+      ],
+      "to": [
+       60,
+       72
+      ],
+      "closure": false,
+      "theta_deg": 113.90625000000001
+     },
+     {
+      "edge_index": 64,
+      "from": [
+       60,
+       72
+      ],
+      "to": [
+       59,
+       72
+      ],
+      "closure": false,
+      "theta_deg": 116.3671875
+     },
+     {
+      "edge_index": 65,
+      "from": [
+       59,
+       72
+      ],
+      "to": [
+       59,
+       71
+      ],
+      "closure": false,
+      "theta_deg": 118.47656249999999
+     },
+     {
+      "edge_index": 66,
+      "from": [
+       59,
+       71
+      ],
+      "to": [
+       58,
+       71
+      ],
+      "closure": false,
+      "theta_deg": 119.53125
+     },
+     {
+      "edge_index": 67,
+      "from": [
+       58,
+       71
+      ],
+      "to": [
+       57,
+       71
+      ],
+      "closure": false,
+      "theta_deg": 121.28906249999999
+     },
+     {
+      "edge_index": 68,
+      "from": [
+       57,
+       71
+      ],
+      "to": [
+       57,
+       70
+      ],
+      "closure": false,
+      "theta_deg": 123.04687499999999
+     },
+     {
+      "edge_index": 69,
+      "from": [
+       57,
+       70
+      ],
+      "to": [
+       56,
+       70
+      ],
+      "closure": false,
+      "theta_deg": 124.1015625
+     },
+     {
+      "edge_index": 70,
+      "from": [
+       56,
+       70
+      ],
+      "to": [
+       56,
+       69
+      ],
+      "closure": false,
+      "theta_deg": 125.859375
+     },
+     {
+      "edge_index": 71,
+      "from": [
+       56,
+       69
+      ],
+      "to": [
+       55,
+       69
+      ],
+      "closure": false,
+      "theta_deg": 127.265625
+     },
+     {
+      "edge_index": 72,
+      "from": [
+       55,
+       69
+      ],
+      "to": [
+       54,
+       68
+      ],
+      "closure": false,
+      "theta_deg": 129.02343749999997
+     },
+     {
+      "edge_index": 73,
+      "from": [
+       54,
+       68
+      ],
+      "to": [
+       53,
+       68
+      ],
+      "closure": false,
+      "theta_deg": 131.8359375
+     },
+     {
+      "edge_index": 74,
+      "from": [
+       53,
+       68
+      ],
+      "to": [
+       53,
+       67
+      ],
+      "closure": false,
+      "theta_deg": 133.59375
+     },
+     {
+      "edge_index": 75,
+      "from": [
+       53,
+       67
+      ],
+      "to": [
+       52,
+       67
+      ],
+      "closure": false,
+      "theta_deg": 135.00000000000003
+     },
+     {
+      "edge_index": 76,
+      "from": [
+       52,
+       67
+      ],
+      "to": [
+       52,
+       66
+      ],
+      "closure": false,
+      "theta_deg": 136.40625
+     },
+     {
+      "edge_index": 77,
+      "from": [
+       52,
+       66
+      ],
+      "to": [
+       51,
+       65
+      ],
+      "closure": false,
+      "theta_deg": 138.1640625
+     },
+     {
+      "edge_index": 78,
+      "from": [
+       51,
+       65
+      ],
+      "to": [
+       51,
+       64
+      ],
+      "closure": false,
+      "theta_deg": 140.9765625
+     },
+     {
+      "edge_index": 79,
+      "from": [
+       51,
+       64
+      ],
+      "to": [
+       50,
+       64
+      ],
+      "closure": false,
+      "theta_deg": 142.734375
+     },
+     {
+      "edge_index": 80,
+      "from": [
+       50,
+       64
+      ],
+      "to": [
+       50,
+       63
+      ],
+      "closure": false,
+      "theta_deg": 144.140625
+     },
+     {
+      "edge_index": 81,
+      "from": [
+       50,
+       63
+      ],
+      "to": [
+       49,
+       63
+      ],
+      "closure": false,
+      "theta_deg": 145.8984375
+     },
+     {
+      "edge_index": 82,
+      "from": [
+       49,
+       63
+      ],
+      "to": [
+       49,
+       62
+      ],
+      "closure": false,
+      "theta_deg": 146.953125
+     },
+     {
+      "edge_index": 83,
+      "from": [
+       49,
+       62
+      ],
+      "to": [
+       49,
+       61
+      ],
+      "closure": false,
+      "theta_deg": 148.7109375
+     },
+     {
+      "edge_index": 84,
+      "from": [
+       49,
+       61
+      ],
+      "to": [
+       48,
+       61
+      ],
+      "closure": false,
+      "theta_deg": 150.46875
+     },
+     {
+      "edge_index": 85,
+      "from": [
+       48,
+       61
+      ],
+      "to": [
+       48,
+       60
+      ],
+      "closure": false,
+      "theta_deg": 151.5234375
+     },
+     {
+      "edge_index": 86,
+      "from": [
+       48,
+       60
+      ],
+      "to": [
+       47,
+       59
+      ],
+      "closure": false,
+      "theta_deg": 153.6328125
+     }
+    ],
+    "edges_over_100nm": [],
+    "max_abs_edge_dh_nm": 9.0
+   }
+  }
+ }
+}

@@ -1,0 +1,115 @@
+duplicate coordinates at cut: {(99, 48): [0, 200]}
+substrate winding chain end psi=6.28276 rad (0.999933 cycles)
+
+==============================================================================
+FORM a
+OPTIC valid ring cells: 201 / 201  max|cerr| all=0.0015 out-sector=0.0014 in-sector=0.0015  winding cycles=1.0001
+   worst {'reg': 174, 'col': 91, 'row': 28, 'theta_deg': 313.59375, 'err_rad': -0.0014704480648934926, 'concession': True, 'form_phase': -0.8119159518252986, 'sub_phase': -0.810445503760405}
+   worst {'reg': 5, 'col': 99, 'row': 53, 'theta_deg': 10.1953125, 'err_rad': -0.0014417353661784205, 'concession': False, 'form_phase': 0.18220061566630572, 'sub_phase': 0.18364235103248414}
+   worst {'reg': 111, 'col': 47, 'row': 39, 'theta_deg': 200.03906250000003, 'err_rad': -0.0012788384222051086, 'concession': False, 'form_phase': -2.7967942708452695, 'sub_phase': -2.7955154324230644}
+   worst {'reg': 0, 'col': 99, 'row': 48, 'theta_deg': 0.3515625, 'err_rad': 0.0012087286403064113, 'concession': False, 'form_phase': 0.0007854674599043596, 'sub_phase': -0.00042326118040199556}
+   worst {'reg': 200, 'col': 99, 'row': 48, 'theta_deg': 359.296875, 'err_rad': 0.0012087286403064113, 'concession': True, 'form_phase': 0.0007854674599043596, 'sub_phase': -0.00042326118040199556}
+PROFILE ring-form-a clock 1652.341 maskpx 3752
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.5 .. 838.5 nm
+  edges evidenced=201 missing=0  max|dh|=238.0 nm  >100nm edges=1
+   BIG edge {'edge_index': 199, 'from': [99, 47], 'to': [99, 48], 'dh_nm': -238.0, 'abs_dh_nm': 238.0, 'closure': False, 'theta_from_deg': 357.89, 'theta_to_deg': 359.3, 'in_keyway_endpoint': True, 'in_concession_from': True}
+  edge 0 (99, 48) -> (99, 49) dh= 1.0 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -238.0 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+==============================================================================
+FORM b
+OPTIC valid ring cells: 201 / 201  max|cerr| all=0.0015 out-sector=0.0015 in-sector=0.0014  winding cycles=0.9999
+   worst {'reg': 112, 'col': 47, 'row': 38, 'theta_deg': 201.79687500000003, 'err_rad': -0.00152132476161837, 'concession': False, 'form_phase': -2.7619074692198233, 'sub_phase': -2.760386144458205}
+   worst {'reg': 175, 'col': 91, 'row': 29, 'theta_deg': 315.0, 'err_rad': 0.0013789589274169067, 'concession': True, 'form_phase': -0.7838111085035472, 'sub_phase': -0.785190067430964}
+   worst {'reg': 165, 'col': 85, 'row': 24, 'theta_deg': 298.4765625, 'err_rad': -0.0012334041712760424, 'concession': True, 'form_phase': -1.0750586430037279, 'sub_phase': -1.0738252388324516}
+   worst {'reg': 119, 'col': 50, 'row': 33, 'theta_deg': 214.1015625, 'err_rad': -0.0012097464673033187, 'concession': False, 'form_phase': -2.543414353134181, 'sub_phase': -2.5422046066668775}
+   worst {'reg': 43, 'col': 78, 'row': 74, 'theta_deg': 77.34375, 'err_rad': -0.0011899405506410332, 'concession': False, 'form_phase': 1.3436971533331148, 'sub_phase': 1.344887093883756}
+PROFILE ring-form-b clock 1653.752 maskpx 3752
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.0 .. 980.5 nm
+  edges evidenced=201 missing=0  max|dh|=241.5 nm  >100nm edges=3
+   BIG edge {'edge_index': 71, 'from': [56, 69], 'to': [55, 69], 'dh_nm': 241.5, 'abs_dh_nm': 241.5, 'closure': False, 'theta_from_deg': 127.27, 'theta_to_deg': 129.02, 'in_keyway_endpoint': False, 'in_concession_from': False}
+   BIG edge {'edge_index': 117, 'from': [49, 34], 'to': [49, 33], 'dh_nm': -238.0, 'abs_dh_nm': 238.0, 'closure': False, 'theta_from_deg': 211.29, 'theta_to_deg': 213.05, 'in_keyway_endpoint': False, 'in_concession_from': False}
+   BIG edge {'edge_index': 199, 'from': [99, 47], 'to': [99, 48], 'dh_nm': -238.0, 'abs_dh_nm': 238.0, 'closure': False, 'theta_from_deg': 357.89, 'theta_to_deg': 359.3, 'in_keyway_endpoint': True, 'in_concession_from': True}
+  edge 0 (99, 48) -> (99, 49) dh= 1.0 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -238.0 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+==============================================================================
+FORM c
+OPTIC valid ring cells: 201 / 201  max|cerr| all=3.1119 out-sector=0.0012 in-sector=3.1119  winding cycles=-0.0000
+   worst {'reg': 181, 'col': 94, 'row': 33, 'theta_deg': 325.8984375, 'err_rad': 3.111865278141666, 'concession': True, 'form_phase': 2.513465074626366, 'sub_phase': -0.5984002035153002}
+   worst {'reg': 180, 'col': 94, 'row': 32, 'theta_deg': 324.14062500000006, 'err_rad': -3.0145447710644184, 'concession': True, 'form_phase': 2.6403925027265593, 'sub_phase': -0.6282480333886082}
+   worst {'reg': 182, 'col': 95, 'row': 33, 'theta_deg': 326.953125, 'err_rad': 3.0046924522604694, 'concession': True, 'form_phase': 2.4272056837035736, 'sub_phase': -0.5774867685568961}
+   worst {'reg': 179, 'col': 93, 'row': 32, 'theta_deg': 322.734375, 'err_rad': -2.897722131643601, 'concession': True, 'form_phase': 2.7348120479073432, 'sub_phase': -0.650651127628642}
+   worst {'reg': 183, 'col': 95, 'row': 34, 'theta_deg': 328.71093749999994, 'err_rad': 2.8436127382253664, 'concession': True, 'form_phase': 2.296752457175275, 'sub_phase': -0.5468602810500913}
+PROFILE ring-form-c clock 1655.163 maskpx 3752
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.0 .. 793.5 nm
+  edges evidenced=201 missing=0  max|dh|=8.5 nm  >100nm edges=0
+  edge 0 (99, 48) -> (99, 49) dh= 1.0 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -5.5 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+==============================================================================
+FORM d
+OPTIC valid ring cells: 201 / 201  max|cerr| all=3.1117 out-sector=0.0014 in-sector=3.1117  winding cycles=0.0000
+   worst {'reg': 181, 'col': 94, 'row': 33, 'theta_deg': 325.8984375, 'err_rad': 3.1116810216289013, 'concession': True, 'form_phase': 2.513280818113601, 'sub_phase': -0.5984002035153002}
+   worst {'reg': 180, 'col': 94, 'row': 32, 'theta_deg': 324.14062500000006, 'err_rad': -3.014524932894026, 'concession': True, 'form_phase': 2.640412340896952, 'sub_phase': -0.6282480333886082}
+   worst {'reg': 182, 'col': 95, 'row': 33, 'theta_deg': 326.953125, 'err_rad': 3.004682262949671, 'concession': True, 'form_phase': 2.4271954943927745, 'sub_phase': -0.5774867685568961}
+   worst {'reg': 179, 'col': 93, 'row': 32, 'theta_deg': 322.734375, 'err_rad': -2.8977139676928614, 'concession': True, 'form_phase': 2.734820211858083, 'sub_phase': -0.650651127628642}
+   worst {'reg': 183, 'col': 95, 'row': 34, 'theta_deg': 328.71093749999994, 'err_rad': 2.8435086115131076, 'concession': True, 'form_phase': 2.2966483304630163, 'sub_phase': -0.5468602810500913}
+PROFILE ring-form-d clock 1656.574 maskpx 3752
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.0 .. 936.0 nm
+  edges evidenced=201 missing=0  max|dh|=241.0 nm  >100nm edges=2
+   BIG edge {'edge_index': 61, 'from': [63, 73], 'to': [62, 73], 'dh_nm': 241.0, 'abs_dh_nm': 241.0, 'closure': False, 'theta_from_deg': 110.04, 'theta_to_deg': 111.8, 'in_keyway_endpoint': False, 'in_concession_from': False}
+   BIG edge {'edge_index': 80, 'from': [50, 64], 'to': [50, 63], 'dh_nm': -239.0, 'abs_dh_nm': 239.0, 'closure': False, 'theta_from_deg': 144.14, 'theta_to_deg': 145.9, 'in_keyway_endpoint': False, 'in_concession_from': False}
+  edge 0 (99, 48) -> (99, 49) dh= 1.5 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -6.0 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+==============================================================================
+FORM e
+OPTIC valid ring cells: 201 / 201  max|cerr| all=0.0014 out-sector=0.0014 in-sector=0.0014  winding cycles=1.0000
+   worst {'reg': 189, 'col': 97, 'row': 39, 'theta_deg': 339.9609375, 'err_rad': 0.001421495561243713, 'concession': True, 'form_phase': -0.3446243896535605, 'sub_phase': -0.3460458852148044}
+   worst {'reg': 11, 'col': 97, 'row': 57, 'theta_deg': 20.039062500000004, 'err_rad': 0.0014052378524533893, 'concession': False, 'form_phase': 0.34628310829609843, 'sub_phase': 0.34487787044364526}
+   worst {'reg': 119, 'col': 50, 'row': 33, 'theta_deg': 214.1015625, 'err_rad': -0.0011648129288834852, 'concession': False, 'form_phase': -2.543369419595761, 'sub_phase': -2.5422046066668775}
+   worst {'reg': 14, 'col': 96, 'row': 60, 'theta_deg': 26.3671875, 'err_rad': -0.0011598177089262585, 'concession': False, 'form_phase': 0.4632710434469255, 'sub_phase': 0.4644308611558519}
+   worst {'reg': 40, 'col': 81, 'row': 74, 'theta_deg': 71.015625, 'err_rad': -0.001043092424647174, 'concession': False, 'form_phase': 1.236784826019154, 'sub_phase': 1.2378279184438012}
+PROFILE ring-form-e clock 1657.9850000000001 maskpx 2773
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.5 .. 838.5 nm
+  edges evidenced=145 missing=56  max|dh|=238.0 nm  >100nm edges=1
+   BIG edge {'edge_index': 199, 'from': [99, 47], 'to': [99, 48], 'dh_nm': -238.0, 'abs_dh_nm': 238.0, 'closure': False, 'theta_from_deg': 357.89, 'theta_to_deg': 359.3, 'in_keyway_endpoint': True, 'in_concession_from': True}
+  MISSING edges: [(67, [58, 71], [57, 71]), (68, [57, 71], [57, 70]), (69, [57, 70], [56, 70]), (70, [56, 70], [56, 69]), (71, [56, 69], [55, 69]), (72, [55, 69], [54, 68]), (73, [54, 68], [53, 68]), (74, [53, 68], [53, 67]), (75, [53, 67], [52, 67]), (76, [52, 67], [52, 66]), (77, [52, 66], [51, 65]), (78, [51, 65], [51, 64]), (79, [51, 64], [50, 64]), (80, [50, 64], [50, 63]), (81, [50, 63], [49, 63]), (82, [49, 63], [49, 62]), (83, [49, 62], [49, 61]), (84, [49, 61], [48, 61]), (85, [48, 61], [48, 60]), (86, [48, 60], [47, 59]), (87, [47, 59], [47, 58]), (88, [47, 58], [47, 57]), (89, [47, 57], [46, 57]), (90, [46, 57], [46, 56]), (91, [46, 56], [46, 55]), (92, [46, 55], [46, 54]), (93, [46, 54], [46, 53]), (94, [46, 53], [45, 53]), (95, [45, 53], [45, 52]), (96, [45, 52], [45, 51]), (97, [45, 51], [45, 50]), (98, [45, 50], [45, 49]), (99, [45, 49], [45, 48]), (100, [45, 48], [45, 47]), (101, [45, 47], [45, 46]), (102, [45, 46], [45, 45]), (103, [45, 45], [45, 44]), (104, [45, 44], [45, 43]), (105, [45, 43], [46, 43]), (106, [46, 43], [46, 42]), (107, [46, 42], [46, 41]), (108, [46, 41], [46, 40]), (109, [46, 40], [46, 39]), (110, [46, 39], [47, 39]), (111, [47, 39], [47, 38]), (112, [47, 38], [47, 37]), (113, [47, 37], [48, 36]), (114, [48, 36], [48, 35]), (115, [48, 35], [49, 35]), (116, [49, 35], [49, 34]), (117, [49, 34], [49, 33]), (118, [49, 33], [50, 33]), (119, [50, 33], [50, 32]), (120, [50, 32], [51, 32]), (121, [51, 32], [51, 31]), (122, [51, 31], [52, 30])]
+  edge 0 (99, 48) -> (99, 49) dh= 1.0 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -238.0 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+==============================================================================
+FORM f
+OPTIC valid ring cells: 201 / 201  max|cerr| all=3.1115 out-sector=0.0011 in-sector=3.1115  winding cycles=-0.0000
+   worst {'reg': 181, 'col': 94, 'row': 33, 'theta_deg': 325.8984375, 'err_rad': 3.1114788452984783, 'concession': True, 'form_phase': 2.513078641783178, 'sub_phase': -0.5984002035153002}
+   worst {'reg': 180, 'col': 94, 'row': 32, 'theta_deg': 324.14062500000006, 'err_rad': -3.014414943169836, 'concession': True, 'form_phase': 2.6405223306211423, 'sub_phase': -0.6282480333886082}
+   worst {'reg': 182, 'col': 95, 'row': 33, 'theta_deg': 326.953125, 'err_rad': 3.0051172016917906, 'concession': True, 'form_phase': 2.4276304331348943, 'sub_phase': -0.5774867685568961}
+   worst {'reg': 179, 'col': 93, 'row': 32, 'theta_deg': 322.734375, 'err_rad': -2.897726467573918, 'concession': True, 'form_phase': 2.7348077119770267, 'sub_phase': -0.650651127628642}
+   worst {'reg': 183, 'col': 95, 'row': 34, 'theta_deg': 328.71093749999994, 'err_rad': 2.8438191627699787, 'concession': True, 'form_phase': 2.296958881719888, 'sub_phase': -0.5468602810500913}
+PROFILE ring-form-f clock 1659.3960000000002 maskpx 3225
+  cal: c600=1200.0 (n=64) c840=1680.0 (n=64) slope=0.50000 nm/code intercept=0.00
+  checks: 600->600.00 nm  840->840.00 nm
+  ring heights range: 600.0 .. 793.5 nm
+  edges evidenced=170 missing=31  max|dh|=9.0 nm  >100nm edges=0
+  MISSING edges: [(56, [67, 74], [66, 74]), (57, [66, 74], [65, 74]), (58, [65, 74], [64, 74]), (59, [64, 74], [63, 74]), (60, [63, 74], [63, 73]), (61, [63, 73], [62, 73]), (62, [62, 73], [61, 73]), (63, [61, 73], [60, 72]), (64, [60, 72], [59, 72]), (65, [59, 72], [59, 71]), (66, [59, 71], [58, 71]), (67, [58, 71], [57, 71]), (68, [57, 71], [57, 70]), (69, [57, 70], [56, 70]), (70, [56, 70], [56, 69]), (71, [56, 69], [55, 69]), (72, [55, 69], [54, 68]), (73, [54, 68], [53, 68]), (74, [53, 68], [53, 67]), (75, [53, 67], [52, 67]), (76, [52, 67], [52, 66]), (77, [52, 66], [51, 65]), (78, [51, 65], [51, 64]), (79, [51, 64], [50, 64]), (80, [50, 64], [50, 63]), (81, [50, 63], [49, 63]), (82, [49, 63], [49, 62]), (83, [49, 62], [49, 61]), (84, [49, 61], [48, 61]), (85, [48, 61], [48, 60]), (86, [48, 60], [47, 59])]
+  edge 0 (99, 48) -> (99, 49) dh= 1.0 evidenced
+  edge 199 (99, 47) -> (99, 48) dh= -6.0 evidenced
+  edge 200 (99, 48) -> (99, 48) dh= 0.0 evidenced
+
+Wrote /workspace/audit/out/return-audit.json

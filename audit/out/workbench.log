@@ -1,0 +1,53 @@
+ * Serving Flask app 'web'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:20650
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [04/Dec/2026 13:41:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:43:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:09] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:09] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "POST /api/captures HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "POST /api/results/run-940a0948507db7683522470118ad/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-940a0948507db7683522470118ad/evidence.zip HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-940a0948507db7683522470118ad/analysis.zip HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-940a0948507db7683522470118ad/report.csv HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-940a0948507db7683522470118ad/receipt.json HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "[35m[1mPOST /api/captures HTTP/1.1[0m" 201 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "POST /api/results/run-c49803eb6089cc6f98477f53158c/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-c49803eb6089cc6f98477f53158c/evidence.zip HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:26] "GET /api/results/run-c49803eb6089cc6f98477f53158c/report.csv HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:27] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:27] "POST /api/results/run-da2714e71520165169a49342498b/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:27] "GET /api/results/run-da2714e71520165169a49342498b/evidence.zip HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:44:27] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:45:50] "POST /api/results/run-940a0948507db7683522470118ad/replay HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:56] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:56] "POST /api/results/run-bdb2faaf8b5fa7bc0bb2dd32124f/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results/run-8d7bb9f8f6352ba9f20e5c766e6b/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results/run-087b6a466b272036d3ab435fe24d/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results/run-45dbfa26f3be36457bcd17b32622/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "POST /api/results/run-371eacc66120a0600e6757f84fb5/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:46:57] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:49:19] "GET /api/results/run-940a0948507db7683522470118ad/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:49:19] "GET /api/results/run-c49803eb6089cc6f98477f53158c/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:50:02] "GET /api/results/run-940a0948507db7683522470118ad/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:50:02] "GET /api/results/run-c49803eb6089cc6f98477f53158c/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:50:35] "GET /api/results/run-940a0948507db7683522470118ad/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:50:35] "GET /api/results/run-c49803eb6089cc6f98477f53158c/layers/projected-wrapped-slope.png HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:55:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:55:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:55:30] "GET /api/results/run-940a0948507db7683522470118ad HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:56:15] "GET /api/library HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 13:56:37] "GET /health HTTP/1.1" 200 -

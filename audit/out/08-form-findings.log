@@ -1,0 +1,15 @@
+form b: run-bdb2faaf8b5fa7bc0bb2dd32124f saved | h-disagree=0 v-disagree=0 | note 226 chars
+form c: run-8d7bb9f8f6352ba9f20e5c766e6b saved | h-disagree=0 v-disagree=7 | note 180 chars
+form d: run-087b6a466b272036d3ab435fe24d saved | h-disagree=0 v-disagree=7 | note 175 chars
+form e: run-45dbfa26f3be36457bcd17b32622 saved | h-disagree=0 v-disagree=0 | note 183 chars
+form f: run-371eacc66120a0600e6757f84fb5 saved | h-disagree=0 v-disagree=7 | note 160 chars
+
+Total saved findings: 8
+ - run-087b6a466b272036d3ab435fe24d phase-gradient | 收件核验·ring-form-d·Adjacent-phase-slopes（判退：两处错缝台阶）
+ - run-371eacc66120a0600e6757f84fb5 phase-gradient | 收件核验·ring-form-f·Adjacent-phase-slopes（待补/不符α：南弧31边缺证）
+ - run-45dbfa26f3be36457bcd17b32622 phase-gradient | 收件核验·ring-form-e·Adjacent-phase-slopes（待补：西弧56边原罩缺证）
+ - run-8d7bb9f8f6352ba9f20e5c766e6b phase-gradient | 收件核验·ring-form-c·Adjacent-phase-slopes（β机械连续/让步扇：不符α本单）
+ - run-bdb2faaf8b5fa7bc0bb2dd32124f phase-gradient | 收件核验·ring-form-b·Adjacent-phase-slopes（判退：键槽外未授权240nm台阶）
+ - run-da2714e71520165169a49342498b repeat | 收件光学独立返照对比·substrate vs ring-form-a
+ - run-940a0948507db7683522470118ad phase-gradient | 环形相位片制片单·底物Adjacent-phase-slopes·方案α
+ - run-c49803eb6089cc6f98477f53158c phase-gradient | 收件核验·ring-form-a光学返照·Adjacent-phase-slopes

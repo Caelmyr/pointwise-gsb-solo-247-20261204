@@ -1,0 +1,397 @@
+{
+ "id": "run-c49803eb6089cc6f98477f53158c",
+ "operation": "phase-gradient",
+ "capture_id": "cap-df7d78be59de8a0087a0c7b5b906",
+ "repeat_capture_id": null,
+ "status": "preview",
+ "created_at": "2026-12-04T13:44:26+00:00",
+ "touched_at": "2026-12-04T13:44:26+00:00",
+ "saved_at": null,
+ "label": null,
+ "notes": null,
+ "archive_kind": null,
+ "sha256": "659590e431f96152365137ed36b86b6e9b22e40493956a7f55a116602c69b4c6",
+ "options": {
+  "edge_limit": 1.8,
+  "point": [
+   99,
+   48
+  ],
+  "projection_angle": 0.0,
+  "roi": [
+   34,
+   10,
+   111,
+   87
+  ],
+  "turn_id": "normal-sense"
+ },
+ "result": {
+  "format": "talbotscatter-analysis/1",
+  "operation": "phase-gradient",
+  "algorithm_version": "talbotscatter-fringe/1.0",
+  "input_sha256": [
+   "df7d78be59de8a0087a0c7b5b906ff4298760556659a3a760f078ed75400e863"
+  ],
+  "options": {
+   "edge_limit": 1.8,
+   "point": [
+    99,
+    48
+   ],
+   "projection_angle": 0.0,
+   "roi": [
+    34,
+    10,
+    111,
+    87
+   ],
+   "turn_id": "normal-sense"
+  },
+  "summary": {
+   "acquisition_provenance": [
+    "synthetic"
+   ],
+   "edge_scope": "Neighbor phase differences follow the principal circular branch. They do not establish absolute phase order.",
+   "fit": {
+    "minimum_steps": 5,
+    "residual_limit": 0.018,
+    "visibility_floor": 0.025
+   },
+   "gradient_projection_deg": 0.0,
+   "horizontal": {
+    "available_derivative_magnitude": {
+     "maximum": 0.47066446126540384,
+     "mean": 0.18599897576403926,
+     "median": 0.19224824107453475,
+     "minimum": 1.4389938190362273e-05,
+     "p95": 0.3620528169256954,
+     "rms": 0.21212989722957984
+    },
+    "disagreeing_two_edges": 0,
+    "native_pixels_one_adjacent_edge": 216,
+    "native_pixels_two_adjacent_edges": 3406,
+    "native_pixels_zero_adjacent_edges": 2307,
+    "under_step_agreement": {
+     "maximum": 0.03667268218809383,
+     "mean": 0.008862246905611005,
+     "median": 0.007463517188904589,
+     "minimum": 1.0695965269036378e-05,
+     "p95": 0.02161224606994505,
+     "rms": 0.011100441476978008
+    }
+   },
+   "maximum_adjacent_edge_difference": 1.8,
+   "native_grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "originals_used": [
+    "covered-1",
+    "covered-2",
+    "covered-3",
+    "empty-1",
+    "empty-2",
+    "empty-3",
+    "empty-4",
+    "empty-5",
+    "empty-6",
+    "empty-7",
+    "empty-8",
+    "specimen-1",
+    "specimen-2",
+    "specimen-3",
+    "specimen-4",
+    "specimen-5",
+    "specimen-6",
+    "specimen-7",
+    "specimen-8"
+   ],
+   "point": {
+    "column": 99,
+    "row": 48,
+    "x_mm": 12.375,
+    "y_mm": 6.0
+   },
+   "point_horizontal": {
+    "converged_slope": -0.0014874563767239835,
+    "left_or_upper": 0.003175454805518285,
+    "right_or_lower": -0.006150367558966252,
+    "slope_support_code": 0
+   },
+   "point_vertical": {
+    "converged_slope": 0.2941137375486882,
+    "left_or_upper": 0.30048952966004094,
+    "right_or_lower": 0.28773794543733544,
+    "slope_support_code": 0
+   },
+   "roi": [
+    34,
+    10,
+    111,
+    87
+   ],
+   "turn": {
+    "angle_deg": 0.0,
+    "empty": [
+     "empty-1",
+     "empty-2",
+     "empty-3",
+     "empty-4",
+     "empty-5",
+     "empty-6",
+     "empty-7",
+     "empty-8"
+    ],
+    "id": "normal-sense",
+    "label": "Operating wavefront sensitivity",
+    "role": "fit",
+    "sensitivity": 1.0,
+    "specimen": [
+     "specimen-1",
+     "specimen-2",
+     "specimen-3",
+     "specimen-4",
+     "specimen-5",
+     "specimen-6",
+     "specimen-7",
+     "specimen-8"
+    ]
+   },
+   "two_axis_supported_pixels": 3620,
+   "vertical": {
+    "available_derivative_magnitude": {
+     "maximum": 0.4708389813935874,
+     "mean": 0.18602066069737794,
+     "median": 0.19279002479030893,
+     "minimum": 4.081667974986658e-05,
+     "p95": 0.3638457622205882,
+     "rms": 0.2121527402259067
+    },
+    "disagreeing_two_edges": 0,
+    "native_pixels_one_adjacent_edge": 216,
+    "native_pixels_two_adjacent_edges": 3406,
+    "native_pixels_zero_adjacent_edges": 2307,
+    "under_step_agreement": {
+     "maximum": 0.0415707389920037,
+     "mean": 0.00890086797439735,
+     "median": 0.007748834628303669,
+     "minimum": 2.20289551933206e-06,
+     "p95": 0.02175242053692994,
+     "rms": 0.011120465859599766
+    }
+   }
+  },
+  "layers": [
+   {
+    "id": "native-horizontal-phase-slope",
+    "title": "Horizontal wrapped phase change rate",
+    "unit": "rad/mm",
+    "palette": "diverging",
+    "display_min": -7.2,
+    "display_max": 7.2,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3622,
+    "pixels_unavailable": 10686,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "256": 10686,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.47066446126540384,
+     "maximum": 0.46989022831368743,
+     "mean": 3.473048843964206e-05,
+     "median": 0.00021773733287044905,
+     "p95": 0.3194718041812268,
+     "rms": 0.21212989722957984
+    }
+   },
+   {
+    "id": "native-vertical-phase-slope",
+    "title": "Vertical wrapped phase change rate",
+    "unit": "rad/mm",
+    "palette": "diverging",
+    "display_min": -7.2,
+    "display_max": 7.2,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3622,
+    "pixels_unavailable": 10686,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "256": 10686,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.4703327956222765,
+     "maximum": 0.4708389813935874,
+     "mean": -3.892756315851455e-05,
+     "median": -0.00022171972007001273,
+     "p95": 0.3200281943630628,
+     "rms": 0.2121527402259067
+    }
+   },
+   {
+    "id": "projected-wrapped-slope",
+    "title": "Wrapped local gradient projected onto the grating axis",
+    "unit": "rad/mm",
+    "palette": "diverging",
+    "display_min": -7.2,
+    "display_max": 7.2,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3620,
+    "pixels_unavailable": 10688,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "256": 10688,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.47066446126540384,
+     "maximum": 0.46989022831368743,
+     "mean": 3.5863982178851635e-05,
+     "median": 0.00021773733287044905,
+     "p95": 0.31949532790011115,
+     "rms": 0.21218842996395898
+    }
+   },
+   {
+    "id": "phase-gradient-magnitude",
+    "title": "Local phase gradient magnitude",
+    "unit": "rad/mm",
+    "palette": "magnitude",
+    "display_min": 0.0,
+    "display_max": 7.2,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3620,
+    "pixels_unavailable": 10688,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "256": 10688,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": 0.2081952217004914,
+     "maximum": 0.4716763469428017,
+     "mean": 0.29238649330728406,
+     "median": 0.27310866683084345,
+     "p95": 0.4340028236738642,
+     "rms": 0.3000959443031689
+    }
+   },
+   {
+    "id": "horizontal-edge-disagreement",
+    "title": "Difference between horizontal adjoining phase edges",
+    "unit": "rad/mm",
+    "palette": "magnitude",
+    "display_min": 0.0,
+    "display_max": 1.8,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3406,
+    "pixels_unavailable": 10902,
+    "gap_counts_by_reason": {
+     "256": 10902,
+     "512": 8379
+    },
+    "statistics": {
+     "minimum": 1.0695965269036378e-05,
+     "maximum": 0.03667268218809383,
+     "mean": 0.008862246905611005,
+     "median": 0.007463517188904589,
+     "p95": 0.02161224606994505,
+     "rms": 0.011100441476978008
+    }
+   },
+   {
+    "id": "vertical-edge-disagreement",
+    "title": "Difference between vertical adjoining phase edges",
+    "unit": "rad/mm",
+    "palette": "magnitude",
+    "display_min": 0.0,
+    "display_max": 1.8,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3406,
+    "pixels_unavailable": 10902,
+    "gap_counts_by_reason": {
+     "256": 10902,
+     "512": 8379
+    },
+    "statistics": {
+     "minimum": 2.20289551933206e-06,
+     "maximum": 0.0415707389920037,
+     "mean": 0.00890086797439735,
+     "median": 0.007748834628303669,
+     "p95": 0.02175242053692994,
+     "rms": 0.011120465859599766
+    }
+   },
+   {
+    "id": "horizontal-edge-count",
+    "title": "Available horizontal adjacent edges",
+    "unit": "edges",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 2.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 5929,
+    "pixels_unavailable": 8379,
+    "gap_counts_by_reason": {
+     "512": 8379
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 2.0,
+     "mean": 1.1853600944510034,
+     "median": 2.0,
+     "p95": 2.0,
+     "rms": 1.5278380436210641
+    }
+   },
+   {
+    "id": "vertical-edge-count",
+    "title": "Available vertical adjacent edges",
+    "unit": "edges",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 2.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 5929,
+    "pixels_unavailable": 8379,
+    "gap_counts_by_reason": {
+     "512": 8379
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 2.0,
+     "mean": 1.1853600944510034,
+     "median": 2.0,
+     "p95": 2.0,
+     "rms": 1.5278380436210641
+    }
+   }
+  ]
+ }
+}

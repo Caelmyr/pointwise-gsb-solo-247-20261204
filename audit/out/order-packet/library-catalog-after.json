@@ -1,0 +1,2010 @@
+{
+ "captures": [
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "8870d93f2335d57b2a6ed47f099b93968f2a9c35f9d5b7e96edb7b36d7a625c9",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "4e76ff2b82da5c53f9587a5424c9e9fa4265fb904db6aee47d439d61ea08b384",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "62e896478e7fd47373e2207a36ec429818e860bfb3566ac590ef8bf5b2961051",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "f121062c5dba4e4abffd1d6830c9258a9bfdbf87870c977d8d988bb7d1ca67c1",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "29d4d7204b378b2fe092c3604cca4de31778bba52747a159a602a05873cd3dd9",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "54ed74410f3ae4f2d2909af17365c6838cf09fd35a37f89c304ebb841f9f5954",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "e37564fffeabe40bc1e4397fc652060e0f01253e7640c8a53b64f9982a89cfb4",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "45124e89500e110cc1e134f6de206322241a620a9775dc6cac04fdbf6de56643",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "8fa52336bcbb6e91d19d83caa934d08cea9001c6a4dde41a5423709938c4f1a8",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "eebd93883edfef60a5d29a147a4df6f24b0bec140ace2b66732e35d54e0fa0d3",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "7f97efee4906ed3b8de233fd456a8f79abccd3b47378fd8bdb4110213b5ebc8e",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "4383e1a63ab35b3ef240771fc62a6081decc1c2d13d025be0939863e37060d98",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "7a61848cde97a40f9e56208fe2525815fe026f8188f322ffc02dcc97296491de",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "cb7cfbc8be6ab3432050d532fef20c74a7c215db2abd0a75c8a1a1ceb30d39c1",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "b4104c93cdbb82a7265cd31989a91d7163dbac1bacb989b5a7f07ecdfe353819",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "21fae5e1e43a5ed93e5595ea31c5bc0524eb95aba343029f39f43eefafe7f455",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "222078c2263bce5810b49ad739223023b81abc033ab36bf9f88d278c562fe568",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "bf77ecf4994f6a85ac0f5b8619f484227ee0ad488be455c1bcec596d8201fce0",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "0b06f01a3c88cafc33b6ba7cdcb581890512b6dad5ba7d7dbff5c7692348aaa5",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-a",
+   "sha256": "df7d78be59de8a0087a0c7b5b906ff4298760556659a3a760f078ed75400e863",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-a",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-df7d78be59de8a0087a0c7b5b906",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "37be57c2208f2c1bd6fd313f7d8abf16df5ea0f1e1dddb64a241f3e5b83eb246",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "65737ff26171aae0f9ad7a3180f61f3dc00c7d16c9822ddc13b0fd5d95f36051",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "04deb632c2575f10600582bcb8d203b39ec8b0815e0d692426a7f714799b9a77",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "fe7ae16a98f68136cc041f45542ae5838dfb63263608725a371425ae443de44c",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "ecc3ab655566bd9b413ba2044b7c2081b9e4be373a6976808b7440b5ca5b46bb",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "268a7360085462e38bd5d286e6fe949177d497fd102ce7352a4d30b3099abf32",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "95800a52ac7ac7dee010659c23c132850f0a5605881c28e4594f6bc20977b869",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "5f003077a14fc88c88147049ca2616c9f0c53d821769f9caf5097c8f6054afd5",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "8a445113ee71355c02ed3384c3a1bb8d853416b0d5d743aef04d77c1212ad189",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "5e08125ba266cb335ff293ebbdb0e2db215b8b7bbbdad2a0ad6de83f36bcb2a8",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "5bcfd354eb87a741f7dd1322256b0a99f883601715146a36c554ce4a1fbf06e1",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "6ab6d1cb3061a45e17e24723df520b677dbcc2163c81075bd3d07b4b696ffa6c",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "38c94d539ec1dbba6c5870f66288ac9b8c9c60082f02ff70c80377c9ccd62c63",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "14d38c46fbbbfea8e30f7252cf6be1ef7ccc60e092d0d73655d52dd244e32459",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "4a6b4d2d68c1dac80dbebe1175bc5aee19de3b8585ded2715dbd558e28cc82f3",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "6aa7178341577e23ef47b9997caae9f9512c6a64d166712eefeff23cdb96a603",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "f8cc0308caf114e71a2172e9e716570c2e5e60ccc78870c7caf87aaf01dfe2f0",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "c1e22312c25ede938081f375ec1fbbbd35f9261d50f260edc21d3352135c1d66",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "ed71e5c1e8f78707d820fe5a9037776fbd32c409d15e9fd8e1896304278b7d31",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-b",
+   "sha256": "479c75a2c37f08966069932146cdf030b5a16251e26f530314f45b9e6b4db6db",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-b",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-479c75a2c37f08966069932146cd",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "90df3325264b17cd114804d2cbd35d0151aec82c407399ed7819e671d840bf4f",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "42a998b9cbe9c42e9a17babb57f290d48e7cb180d047b2b39ae0bc17c95a9fb8",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "cb3e0d4bb4af059db0daf0d13dd8e4814c68c82c3f6683e1e887c56d815afccf",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "5dd2c45593ce461aaa51733be9742146d3e1aa2564078d701a603576d9de411a",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "21763d72c1147755ee52db61d37c69bfec8c3aeb546f93a54831a1fc88a173d3",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "3a770258d4e61434c9cde3f5408f1514f3e6c36f52d70b66db063653f2cb4cec",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "a34d9bfed683cad26bd05d7e1ec5bf4677e541c0ddc292a4b70e5dec22700d6a",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "602247e941577f0776375ef3da10ceee3441954c1b1fdfcc158b641d652c1dbe",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "131eac9e101c3f414aa6309e95c3561cc0b417d5276a3b35f6bea172d25ce157",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "b9bcf24d51029f5d8c3c8fd702947aa3b46d80f6b12b6f13b43095d08aff17c7",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "a250fbdd97273bb11db0562bd11a763b0e6e3b85c199c072e2b6c424869fab1e",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "1844c82eb4842f6aee01cf404ba9893dbb75ef22b15f872a6fa36c7175fb6698",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "87d2edf84aefd4bff9378d7af51d1105035e2aa653d0f5c2719aae7313564d57",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "3fd5308526822ae4597ad6400766d08aad60d755101e92221e98a7881f3d50cc",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "1aac07b7a3bb6762e6c780394bd087718db1fbf4893532ca44d59c8b3c0c9d94",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "3b1807b357abe8df3eed97e764d16372f7566ad20bdb5b4129f7da853cf16ff0",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "8019a6627bb73eabd04d2e63775da4ea31d1920982b7c8f598b65a0430564e77",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "666df44860c99133186379574c000f419934c2589987aaacc87f1d387e3c1964",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "4727920bc630c79d8c61ba972f3587a6ba7b74f62c99f8335921b36ecfba8184",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-c",
+   "sha256": "47f7b3db150ab12d2b33b0976bb41374019952751347308253010c8bde153aad",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-c",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-47f7b3db150ab12d2b33b0976bb4",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "c30590a4867bcb84a793400aa3f772077120609fed426966ed2e857b855ca7db",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "cc622bc595d8f9b8a30bd75c9960216bab76e2045ad2aab351c637224a487e16",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "e741f263e7751d797ef62e906dc955a9c6d66c5389460b9d5583da2cb884aaf4",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "8fa2954fbdb42cff9301a09acd9cd2a82ff41c1e42336012925137767cad6103",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "d193814df3121d63e87bba270642be5a1436b2cc08b7db3cc21e4864ac15628b",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "1c1961cab617bb7180cd26f8c4d73ec0749f7acb4e979ea6301c0f2647ffcbaf",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "fc7102e11da7289c38520aeaff53fc0a1e37fd159921b8aff46f90080b2f54dd",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "3c8988cf6b76769c13230c4aa18f6208cbdc3435271089e8535e196eac0050b7",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "8dd9a794340f9f0fc767f1d4be0dfffa6538cd69b81769e5b2016161839db525",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "6cb5f68069d00d3745ac801be277e27863c53a3e2d7677094f775f595cb601b6",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "622cd2d9890fe3c32ca625f67ed5b6608d77adc5de910306830766577be2c4cc",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "6248b9aac12e35ea35831828a58d73003f7cdca6eb50c1341dffec670a82d1e4",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "46f5afcee7d2153188ce1b70010425ae5744c6ad40eda4d258ac9a1e8f98d75e",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "61e068ff3e8b4d3047adccb0bc900892796d92f10366fed7c2901413c7aacec2",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "f6f9ec4d994d435fc563395b7b035173288e0e995af34b448566f07140c28d97",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "e1340924b567fe4e8762458202c85f3d7b6826c9a1affdcfdc27a9146b2652a2",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "2057e9f42f018f1441337e3036465e5c46d3e1badb38c78183e20dd3ea362084",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "fc0e5f392b2393125d3f307590ff3f96a075ca60bf0873ee93a1f9472dfc998a",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "dfa65bca98c0936ce5364232b5eb2e4fbb7edf5021c64052f7a711bd5e360739",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-d",
+   "sha256": "57bd8229c0f74e220f0952e1f2d96fc7add68bae6556e6b88e7d48556de70335",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-d",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-57bd8229c0f74e220f0952e1f2d9",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "c979df5a9cfe1812473827365767d1c5cb863a454f97d8328f164ec035bbf53e",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "1406654e41ee304f6e42de5d2d195a0eeb5cf7557f4361d284adeaf72559af1e",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "d1136433cd85f1e4886294ac759e6b5c524fff203979b48b75df7b3c8c612ac4",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "39debae7dd9b21108c8baa33a5d85870ba7d4114e27a7f1d05a6b816217ccccd",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "2efd915479d89dcfb5a2f998560b326f4def976546104de6063ed16a516ed572",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "c416e033b0a4943803585ab654ea21b07d757e6a2b4bcf9978d3cc9e35483dc3",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "541314fd004606edb99c97324838655f53605da0b93de98272b9bbcddb2d8453",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "3eebc31d614a810776acfec2e5b2936d23c03233f6c8dc9bb5951d6efb8ff130",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "5727152cd7517ec8901b8f3cb052864f34cf758d36b29cf05e0d4d2cac4159fe",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "2b92f497b9110c47d4264d155ebc46ea50bc8921a66fdcad85210ea41316974f",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "04e914214340cd3efe0b7c160810022ab8bde289c424c16bb1e5343c21ddbaa7",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "264576985cdb7332858c5524bc7df7cd6e7e158d86da3aaeef0534f75fd59874",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "752bc0df2086ef8b730098986363e8de4ae3dd3a6073220606259aee5bb452ce",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "e2d2c03889335fdb0e575a13193be82a110a2824d46a4d9e26c7d7450a043638",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "bdb7c89434debc2aafb69f073628187e3cf724a7de1cf338dc7174bf47ee796c",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "deeddd4df5e20dc1150df24477a9841bd71a9c3f1f60ccbf649fcc1eafb0fb47",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "42d9a17c0a4f906208db64a2be7a4474ba64009ec0210aeafcfdf39a32240ccf",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "f3b3a6d147e7d50eee26fd317f6f8c38231ea51df2848f2f835c47345d3f9fcf",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "95bbf7ff20bf89c327a6a103582dc91a9e0b4d26b47e1ec89f681dd4f9d6c535",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-e",
+   "sha256": "3d2ad81bf4ec5a5b359d808aa13bba0192978d0cea28d9ac882c0d797eee3f3d",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-e",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-3d2ad81bf4ec5a5b359d808aa13b",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "9761741361c7b15543e26adba06e2e81d1911bba60f8b9b9b3919f7f39813316",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "d63d313270fd6115e097952d11b88b8c3081a5965883c48d0dd73a2102bca6f7",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "f976951674859f561027ab27fb23f2005bb1ec1a76272d243a6b8d702d5615e6",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "c0a7d58023c82c3525ff52a35cd6a6e45ec623e44c6906eac911ee4e7f33c4a1",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "93c44414153699c0072829c4bdde5ec784c567ef649f7b8365362a6f253f8589",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "6221c70dd4c24743f30177fb47dc1faad4e0131ad42a9e624f744efed6c0cd3d",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "a4549898b8c3b45e5eb6c955340ecd519c9952cda6916fd7f8c26bc66f948d87",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "8a51e7f1d70a6c90a515cb11f087f7ee6418ccdae0324fff1dd7cf426c657fd7",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "dbd32e3d568a49cef95cdb2b846d390f388092e56f5312c60bc794a08220966c",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "b23b8708a8309bbe63d8651f43be7f17ddbfa85c2e5b3914878df9ab2ca0458c",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "dffe5e1563473e79e04cf7530dc7c7b5326f79769a3e9b5e83dce8c522cd19c1",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "b6f5fe1cd2f6d6d6e51d7aa9b272b5767173f3e1b650c91b99d5c4e985a76785",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "6a75793ba2dc93bd27c40d62825bdad8225d0f5ba20304fe0591332629e6d70c",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "794acd3e20a369d1ea86fee3a1e288c7b1164d70168a99f504abb393e1503ec6",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "e375506a4c65c0b1c916837548f434bdf4cd02f96ac2a39f11cc4573170d507c",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "0bd00ad9cf15b75a29f8fd078fc7ae9ad39704a1ce4b714fe0fa03f2d505eaae",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "a03e219aca136f10db368e9165d97c93ca6ed0eb33272fb5ea87bad2d3477e98",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "b465af6c3f8c44b9429dde6df5b850754a2d5dd1482be1d78c2255b9752d3320",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "f03ab58857c678ed64f2562830123b052eea3bb2144427b7c42a34ff00bb38d7",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "ring-form-f",
+   "sha256": "06e20b05725e85514cb87ec75bab2c5bf6dc857a367178135c13ca81667791fb",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront ring-form-f",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-06e20b05725e85514cb87ec75bab",
+   "added_at": "2026-12-04T13:44:26+00:00"
+  },
+  {
+   "camera": {
+    "ceiling_adu": 65535,
+    "empty_min_adu": 850.0,
+    "floor_adu": 0,
+    "linear_max_adu": 59000,
+    "linear_min_adu": 1250,
+    "read_noise_adu": 6.0
+   },
+   "dark": [
+    "covered-1",
+    "covered-2",
+    "covered-3"
+   ],
+   "diagnostics": [],
+   "frames": [
+    {
+     "id": "covered-1",
+     "label": "Covered reference 1",
+     "phase_rad": null,
+     "raw_sha256": "b94279849d8e68e9ff800070a6f95042d9ef050fad83d7b586e387e0a7f93475",
+     "role": "covered",
+     "seconds": 0.0,
+     "support_sha256": "aa7f7051c0ab7f37f22b52b8852c734ed63e9abd32e81ea869af58ff8f29674b"
+    },
+    {
+     "id": "covered-2",
+     "label": "Covered reference 2",
+     "phase_rad": null,
+     "raw_sha256": "e07e0775ad46033b89b338cc8bf6bb6387aedd5bd414f4fe50576423040a90d1",
+     "role": "covered",
+     "seconds": 15.3,
+     "support_sha256": "a4291ffa051345801ff0d74012459bd3b8deb59f107639c5381111fcb88e1ede"
+    },
+    {
+     "id": "covered-3",
+     "label": "Covered reference 3",
+     "phase_rad": null,
+     "raw_sha256": "dc522054974e1b7c40dff86214f42e9e51fba885069049fcbc9cb6a05746f34a",
+     "role": "covered",
+     "seconds": 30.0,
+     "support_sha256": "af998e1e824ee9ff8c9edbf3a20b000858c0c774a8c6e73790f02600eecca4b1"
+    },
+    {
+     "id": "empty-1",
+     "label": "empty-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "9392791755bc79a72b01222e9f07603ac7a716e9b9dc4ea716986d16f009903f",
+     "role": "empty",
+     "seconds": 3.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-2",
+     "label": "empty-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "1a62e04fd1fbbf38629932b6553a59cc967fe78afe28c61177dba9b4c6913fd7",
+     "role": "empty",
+     "seconds": 4.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-3",
+     "label": "empty-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "e73f9cd32c939f3dc5028c0d3b936a1719272b21b3575411dde0fd2c41d6a436",
+     "role": "empty",
+     "seconds": 5.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-4",
+     "label": "empty-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "e772f7e48e18b3170f707dbda53694d82150889dfe49b151f3416011064c69bf",
+     "role": "empty",
+     "seconds": 6.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-5",
+     "label": "empty-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "091fc586894a8a34966c98a3df4cb06572bf863f2b12a320c6645233444fe43b",
+     "role": "empty",
+     "seconds": 7.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-6",
+     "label": "empty-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "bfc9b9bbf88c762ba02c5f6841cba81159d8c84847778cc67cf85ba4683c5c83",
+     "role": "empty",
+     "seconds": 8.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-7",
+     "label": "empty-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "3f3cc7ae1b5c19e1ffe7ef4f2b3777526be9b430b8c43f7e0275298074452639",
+     "role": "empty",
+     "seconds": 9.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "empty-8",
+     "label": "empty-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "eaab2df2b991f4427cebbe273a0ac7914adef270ef9014a17f7130b71b3127db",
+     "role": "empty",
+     "seconds": 10.0,
+     "support_sha256": "d7ddeeb0fb5048c6f8e6003b48f03f18649917384ba503f97022ddff41cd5d60"
+    },
+    {
+     "id": "specimen-1",
+     "label": "specimen-1",
+     "phase_rad": 0.07,
+     "raw_sha256": "32d72addeb5032030ffa427c8f43738f62884689ba626e237c4a4e7bc9cae3a6",
+     "role": "specimen",
+     "seconds": 14.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-2",
+     "label": "specimen-2",
+     "phase_rad": 0.83,
+     "raw_sha256": "0f4d2fab46d07173645675092ec4776703226e71f57d2ffacf17dc9efd81ee4d",
+     "role": "specimen",
+     "seconds": 15.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-3",
+     "label": "specimen-3",
+     "phase_rad": 1.75,
+     "raw_sha256": "60bcd896448b80d71094c5673cd7f8fbe2da87377725acdbcda3a9713f1f5a46",
+     "role": "specimen",
+     "seconds": 16.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-4",
+     "label": "specimen-4",
+     "phase_rad": 2.47,
+     "raw_sha256": "806a92abbbb466fcafa369d7f79f36355278ede01b51986580deb552eaca2c71",
+     "role": "specimen",
+     "seconds": 17.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-5",
+     "label": "specimen-5",
+     "phase_rad": 3.26,
+     "raw_sha256": "cb40c4a1ba8199c73cb3f601c2b648511ea22a0406bdc4db837db549a04f929b",
+     "role": "specimen",
+     "seconds": 18.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-6",
+     "label": "specimen-6",
+     "phase_rad": 4.12,
+     "raw_sha256": "31758b2f0d2d1788a4ae4f556036f84e3de23390aa7f6fe091156dd859beb6c2",
+     "role": "specimen",
+     "seconds": 19.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-7",
+     "label": "specimen-7",
+     "phase_rad": 4.77,
+     "raw_sha256": "f7e11a7cc23ec3af58b57c2b8de6df18f11b080649bf04dd29341a08700fe619",
+     "role": "specimen",
+     "seconds": 20.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    },
+    {
+     "id": "specimen-8",
+     "label": "specimen-8",
+     "phase_rad": 5.76,
+     "raw_sha256": "e0708a20f699d1757896208e9e0ab016ad3dacb1437a357da8edd1720eb49520",
+     "role": "specimen",
+     "seconds": 21.0,
+     "support_sha256": "1964ac874ce3db4944011d387fe2aafa84af5d6f7525e4a9e0b0b01a22056b5e"
+    }
+   ],
+   "grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "kind": "synthetic",
+   "revision": "substrate",
+   "sha256": "ff325b6d5c9ea3d84832c2a82cb35bb4023acc418c4ea0b26c077276530d6a4e",
+   "specimen_id": "annular-phase-plate",
+   "title": "Synthetic annular wavefront substrate",
+   "turns": [
+    {
+     "angle_deg": 0.0,
+     "empty": [
+      "empty-1",
+      "empty-2",
+      "empty-3",
+      "empty-4",
+      "empty-5",
+      "empty-6",
+      "empty-7",
+      "empty-8"
+     ],
+     "id": "normal-sense",
+     "label": "Operating wavefront sensitivity",
+     "role": "fit",
+     "sensitivity": 1.0,
+     "specimen": [
+      "specimen-1",
+      "specimen-2",
+      "specimen-3",
+      "specimen-4",
+      "specimen-5",
+      "specimen-6",
+      "specimen-7",
+      "specimen-8"
+     ]
+    }
+   ],
+   "id": "cap-ff325b6d5c9ea3d84832c2a82cb3",
+   "added_at": "2026-12-04T13:44:09+00:00"
+  }
+ ],
+ "saved": [
+  {
+   "id": "run-da2714e71520165169a49342498b",
+   "operation": "repeat",
+   "capture_id": "cap-ff325b6d5c9ea3d84832c2a82cb3",
+   "repeat_capture_id": "cap-df7d78be59de8a0087a0c7b5b906",
+   "status": "saved",
+   "created_at": "2026-12-04T13:44:27+00:00",
+   "touched_at": "2026-12-04T13:44:27+00:00",
+   "saved_at": "2026-12-04T13:44:27+00:00",
+   "label": "收件光学独立返照对比·substrate vs ring-form-a",
+   "notes": "TalbotScatter Independent return：底物substrate(目标)为主、ring-form-a为独立返照，同网格/基准/方向/灵敏度/角色；ROI[34,10,111,87]，phase_limit_rad=.06。环域圆差最大约.002rad，远低于限；与环形专项审计及触针结论一致。",
+   "archive_kind": "workbench",
+   "sha256": "b17a5a9a65b4695987c3d9dfb2522657a7afbe7a1bb8cc7e1cee553d72c11380",
+   "options": {
+    "return_turn_id": "normal-sense",
+    "roi": [
+     34,
+     10,
+     111,
+     87
+    ],
+    "turn_id": "normal-sense"
+   }
+  },
+  {
+   "id": "run-940a0948507db7683522470118ad",
+   "operation": "phase-gradient",
+   "capture_id": "cap-ff325b6d5c9ea3d84832c2a82cb3",
+   "repeat_capture_id": null,
+   "status": "saved",
+   "created_at": "2026-12-04T13:44:09+00:00",
+   "touched_at": "2026-12-04T13:44:26+00:00",
+   "saved_at": "2026-12-04T13:44:26+00:00",
+   "label": "环形相位片制片单·底物Adjacent-phase-slopes·方案α",
+   "notes": "原相移8步[0.07,.83,1.75,2.47,3.26,4.12,4.77,5.76]rad，空束+3覆盖帧+原罩SHA核验。r27线512角→201登记，闭环净+1周。采用单值实高h=600+240φ号/2π(nm)：工作线600.0–838.6、环域599.98–838.96，均在500–1150。登记唯一缝边E199(99,47)→(99,48)东键槽，有向−238.6nm(=240一周)；余199实边|Δh|≤2.03nm。承诺α：全环有号光相圆误差≤.04(实测≤.002)，触针除E199外≤100nm，不启用285–360光让步。核ring-form-a全证、对设计RMS.28nm→接收；b/d他边未授权台阶退，e遮弧待补，c/f属β方案不改本单。明细见order-packet。",
+   "archive_kind": "workbench",
+   "sha256": "a213cd5ef5b5016bab62f8c1c05d6f2dccedebe3268ced290570a7549a8df1eb",
+   "options": {
+    "edge_limit": 1.8,
+    "point": [
+     99,
+     48
+    ],
+    "projection_angle": 0.0,
+    "roi": [
+     34,
+     10,
+     111,
+     87
+    ],
+    "turn_id": "normal-sense"
+   }
+  },
+  {
+   "id": "run-c49803eb6089cc6f98477f53158c",
+   "operation": "phase-gradient",
+   "capture_id": "cap-df7d78be59de8a0087a0c7b5b906",
+   "repeat_capture_id": null,
+   "status": "saved",
+   "created_at": "2026-12-04T13:44:26+00:00",
+   "touched_at": "2026-12-04T13:44:26+00:00",
+   "saved_at": "2026-12-04T13:44:26+00:00",
+   "label": "收件核验·ring-form-a光学返照·Adjacent-phase-slopes",
+   "notes": "同specimen annular-phase-plate、datum annular-datum-2、146x98/pitch0.125、同8相移；工件号ring-form-a与独立触针source配对。光学对底物环域3624原格最大圆相位误差0.0019rad(阈.04)，环绕数+1。触针用本趟量块600/840中位码1200/1680重建尺0.5nm/code；r27实际环线201边全证，仅本单登记E199(99,47→99,48)实降238nm=东键槽授权缝，余边≤2nm；轮廓对采用设计3624格RMS0.28/max1.11nm。完整证实本单α，判定接收此成件。",
+   "archive_kind": "workbench",
+   "sha256": "659590e431f96152365137ed36b86b6e9b22e40493956a7f55a116602c69b4c6",
+   "options": {
+    "edge_limit": 1.8,
+    "point": [
+     99,
+     48
+    ],
+    "projection_angle": 0.0,
+    "roi": [
+     34,
+     10,
+     111,
+     87
+    ],
+    "turn_id": "normal-sense"
+   }
+  }
+ ],
+ "operations": [
+  {
+   "id": "native-frame",
+   "title": "Original frame",
+   "hint": "Read native counts, independent masks and detector codes.",
+   "controls": [
+    "frame_id"
+   ]
+  },
+  {
+   "id": "detector-check",
+   "title": "Detector reference",
+   "hint": "Audit covered-reference drift and time-bracket correction.",
+   "controls": [
+    "frame_id",
+    "drift_limit_adu"
+   ]
+  },
+  {
+   "id": "fringe-trace",
+   "title": "Fringe trace",
+   "hint": "Inspect each retained phase at a native specimen pixel.",
+   "controls": [
+    "turn_id",
+    "point"
+   ]
+  },
+  {
+   "id": "transmission",
+   "title": "Transmission",
+   "hint": "Normalize the fitted specimen mean against the empty channel.",
+   "controls": [
+    "turn_id"
+   ]
+  },
+  {
+   "id": "phase",
+   "title": "Differential phase",
+   "hint": "Read signed phase relative to the fitted empty-channel fringe.",
+   "controls": [
+    "turn_id"
+   ]
+  },
+  {
+   "id": "scatter",
+   "title": "Dark-field attenuation",
+   "hint": "Map the logarithmic loss of relative fringe visibility.",
+   "controls": [
+    "turn_id"
+   ]
+  },
+  {
+   "id": "directional-tensor",
+   "title": "Directional tensor",
+   "hint": "Fit attenuation across physical grating directions.",
+   "controls": [
+    "turn_ids"
+   ]
+  },
+  {
+   "id": "angular-witness",
+   "title": "Angular witness",
+   "hint": "Compare a held-out grating turn to the fitted directional field.",
+   "controls": [
+    "witness_turn_id",
+    "limit"
+   ]
+  },
+  {
+   "id": "sensitivity-series",
+   "title": "Sensitivity change",
+   "hint": "Compare the same grating direction at two recorded sensitivities.",
+   "controls": [
+    "turn_id",
+    "second_turn_id",
+    "limit"
+   ]
+  },
+  {
+   "id": "repeat",
+   "title": "Independent return",
+   "hint": "Compare same-datum acquisitions on common native pixels.",
+   "controls": [
+    "turn_id",
+    "return_turn_id",
+    "repeat_capture_id"
+   ]
+  },
+  {
+   "id": "orientation",
+   "title": "Principal orientations",
+   "hint": "Screen resolvable physical axes and compare them by native region.",
+   "controls": [
+    "turn_ids",
+    "minimum_fraction",
+    "minimum_gap"
+   ]
+  },
+  {
+   "id": "mapped-regions",
+   "title": "Optical regions",
+   "hint": "Measure supported connected regions above a physical channel level.",
+   "controls": [
+    "turn_id",
+    "field",
+    "level",
+    "component_min_pixels"
+   ]
+  },
+  {
+   "id": "complex-visibility",
+   "title": "Complex visibility",
+   "hint": "Preserve the signs and resolve the fitted carrier before reporting phase.",
+   "controls": [
+    "turn_id",
+    "point",
+    "carrier_floor"
+   ]
+  },
+  {
+   "id": "phase-residuals",
+   "title": "Phase residual audit",
+   "hint": "Locate phase model departures by original and detector pixel.",
+   "controls": [
+    "turn_id",
+    "channel",
+    "residual_marker",
+    "phase_sectors"
+   ]
+  },
+  {
+   "id": "phase-sampling",
+   "title": "Recorded phase coverage",
+   "hint": "Locate holes in the recorded phase arc after applying independent native masks.",
+   "controls": [
+    "turn_id",
+    "maximum_phase_gap_rad",
+    "maximum_phase_condition"
+   ]
+  },
+  {
+   "id": "phase-gradient",
+   "title": "Adjacent phase slopes",
+   "hint": "Compare native neighbor phase steps and retain their signed gradient.",
+   "controls": [
+    "turn_id",
+    "point",
+    "edge_limit",
+    "projection_angle"
+   ]
+  },
+  {
+   "id": "harmonic-audit",
+   "title": "Harmonic controls",
+   "hint": "Measure second harmonic and predict interleaved independent phases.",
+   "controls": [
+    "turn_id",
+    "point",
+    "harmonic_marker"
+   ]
+  },
+  {
+   "id": "direction-influence",
+   "title": "Recorded direction influence",
+   "hint": "Leave one recorded turn out and compare it with the remaining model.",
+   "controls": [
+    "turn_ids",
+    "direction_limit",
+    "axis_minimum"
+   ]
+  },
+  {
+   "id": "empty-stability",
+   "title": "Independent empty return",
+   "hint": "Isolate illumination, reference visibility and residual phase changes.",
+   "controls": [
+    "turn_id",
+    "return_turn_id",
+    "repeat_capture_id",
+    "reference_mean_limit",
+    "reference_visibility_limit",
+    "reference_phase_limit"
+   ]
+  },
+  {
+   "id": "native-coherence",
+   "title": "Resolved carrier coherence",
+   "hint": "Compare phase cancellation across measured neighboring pixels.",
+   "controls": [
+    "turn_id",
+    "point",
+    "window_radius",
+    "window_support",
+    "cancellation_limit"
+   ]
+  },
+  {
+   "id": "source-coverage",
+   "title": "Native support overlap",
+   "hint": "Measure co-observation on a set of original masks.",
+   "controls": [
+    "frame_ids"
+   ]
+  },
+  {
+   "id": "source-check",
+   "title": "Reference geometry",
+   "hint": "Check the native reference for spatial response, shape and alignment.",
+   "controls": [
+    "frame_id",
+    "check_id"
+   ]
+  },
+  {
+   "id": "original-return",
+   "title": "Original return pair",
+   "hint": "Compare raw frames and their own masks before fitting.",
+   "controls": [
+    "frame_id",
+    "second_frame_id",
+    "repeat_capture_id"
+   ]
+  }
+ ],
+ "source_checks": [
+  {
+   "id": "flat-reference",
+   "title": "Reference uniformity"
+  },
+  {
+   "id": "edge-spread",
+   "title": "Slanted-edge sharpness"
+  },
+  {
+   "id": "focus-tiles",
+   "title": "Local edge sharpness"
+  },
+  {
+   "id": "paired-contrast",
+   "title": "Four-direction contrast"
+  },
+  {
+   "id": "holes",
+   "title": "Mask clearance"
+  },
+  {
+   "id": "texture",
+   "title": "Detector pattern strength"
+  },
+  {
+   "id": "banding-orient",
+   "title": "Directional readout structure"
+  },
+  {
+   "id": "banding-spectrum",
+   "title": "Periodic detector structure"
+  }
+ ],
+ "demos": [
+  {
+   "id": "initial",
+   "title": "Woven laminate · primary exposure",
+   "short_name": "Primary scan"
+  },
+  {
+   "id": "repeat",
+   "title": "Woven laminate · independent return",
+   "short_name": "Independent return"
+  }
+ ]
+}

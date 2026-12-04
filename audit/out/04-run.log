@@ -1,0 +1,21 @@
+optical mask pixels: 3624  annulus r17-38 cells: 3624
+mask cells outside r17-38: 0  radii of those: []
+annulus ramp residual delta(measured wrapped - theta): n=3624 max|d|=0.00144 rms=0.00035 rad
+design height grid over annulus: 599.98 .. 838.96 nm
+design heights within [500,1150]: True
+
+Adopted scheme alpha working line:
+  registered seam E199: {'edge_index': 199, 'from_col': 99, 'from_row': 47, 'to_col': 99, 'to_row': 48, 'closure_algorithm_edge': False, 'theta_from_deg': 357.891, 'theta_to_deg': 359.297, 'h_from_nm': 838.59, 'h_to_nm': 599.98, 'directed_dh_nm': -238.61, 'abs_dh_nm': 238.61, 'inside_east_keyway': True, 'in_concession_285_360': True, 'registered_adopted_seam': True, 'meets_100nm_rule_except_registered': True}
+  non-seam real edges: 199  max|dh| = 2.03 nm  over100: []
+  adopted cell heights: 599.98 .. 838.59 nm
+wrote annulus CSV rows: 3624
+
+Form-a profile vs adopted design on 3624 common annulus cells: mean -0.005 rms 0.282 max|d| 1.11 nm
+OPT a {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 0.0019357970181022033, 'annulus_max_circ_err_outside_concession_rad': 0.0015529050649165654, 'annulus_max_circ_err_inside_concession_rad': 0.0019357970181022033, 'annulus_rms_circ_err_rad': 0.0004962663487662939}
+OPT b {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 0.002069764151773068, 'annulus_max_circ_err_outside_concession_rad': 0.002069764151773068, 'annulus_max_circ_err_inside_concession_rad': 0.001828938829017801, 'annulus_rms_circ_err_rad': 0.0004943038474211455}
+OPT c {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 3.139591443029331, 'annulus_max_circ_err_outside_concession_rad': 0.0018024567962031668, 'annulus_max_circ_err_inside_concession_rad': 3.139591443029331, 'annulus_rms_circ_err_rad': 0.7950729765075023}
+OPT d {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 3.139343377744831, 'annulus_max_circ_err_outside_concession_rad': 0.0018770369217806504, 'annulus_max_circ_err_inside_concession_rad': 3.139343377744831, 'annulus_rms_circ_err_rad': 0.7950754548881029}
+OPT e {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 0.0024069322386743863, 'annulus_max_circ_err_outside_concession_rad': 0.0017988251341125583, 'annulus_max_circ_err_inside_concession_rad': 0.0024069322386743863, 'annulus_rms_circ_err_rad': 0.000499028353275833}
+OPT f {'annulus_n': 3624, 'annulus_max_circ_err_all_rad': 3.1397785302888295, 'annulus_max_circ_err_outside_concession_rad': 0.0018685672254026287, 'annulus_max_circ_err_inside_concession_rad': 3.1397785302888295, 'annulus_rms_circ_err_rad': 0.7950666347407834}
+
+wrote /workspace/audit/out/order/production-order.json

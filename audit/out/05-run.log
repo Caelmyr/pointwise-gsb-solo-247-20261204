@@ -1,0 +1,107 @@
+====================================================================== FORM c OPTIC sector detail
+ reg155 th= 280.20 cell=( 77, 21) sub=-1.388 form=-1.388 err=-0.000
+ reg156 th= 281.25 cell=( 77, 22) sub=-1.381 form=-1.381 err=+0.000
+ reg157 th= 282.66 cell=( 78, 22) sub=-1.344 form=-1.344 err=+0.000
+ reg158 th= 284.77 cell=( 79, 22) sub=-1.308 form=-1.308 err=+0.000
+ reg159 th= 287.23 cell=( 80, 22) sub=-1.272 form=-1.273 err=-0.000
+ reg160 th= 288.98 cell=( 81, 22) sub=-1.238 form=-1.238 err=-0.000
+ reg161 th= 290.04 cell=( 81, 23) sub=-1.225 form=-1.226 err=-0.001
+ reg162 th= 291.80 cell=( 82, 23) sub=-1.190 form=-1.283 err=-0.094
+ reg163 th= 293.91 cell=( 83, 23) sub=-1.156 form=-1.427 err=-0.271
+ reg164 th= 296.37 cell=( 84, 24) sub=-1.107 form=-1.633 err=-0.526
+ reg165 th= 298.48 cell=( 85, 24) sub=-1.074 form=-1.771 err=-0.697
+ reg166 th= 299.53 cell=( 85, 25) sub=-1.056 form=-1.847 err=-0.790
+ reg167 th= 301.29 cell=( 86, 25) sub=-1.024 form=-1.982 err=-0.958
+ reg168 th= 303.05 cell=( 87, 25) sub=-0.993 form=-2.113 err=-1.120
+ reg169 th= 304.10 cell=( 87, 26) sub=-0.973 form=-2.199 err=-1.226
+ reg170 th= 305.86 cell=( 88, 26) sub=-0.942 form=-2.326 err=-1.384
+ reg171 th= 307.27 cell=( 88, 27) sub=-0.919 form=-2.420 err=-1.500
+ reg172 th= 309.02 cell=( 89, 27) sub=-0.890 form=-2.544 err=-1.654
+ reg173 th= 311.84 cell=( 90, 28) sub=-0.838 form=-2.764 err=-1.926
+ reg174 th= 313.59 cell=( 91, 28) sub=-0.810 form=-2.877 err=-2.066
+ reg175 th= 315.00 cell=( 91, 29) sub=-0.785 form=-2.985 err=-2.200
+ reg176 th= 316.41 cell=( 92, 29) sub=-0.760 form=-3.092 err=-2.332
+ reg177 th= 318.16 cell=( 92, 30) sub=-0.733 form=+3.078 err=-2.472
+ reg178 th= 320.98 cell=( 93, 31) sub=-0.680 form=+2.858 err=-2.744
+ reg179 th= 322.73 cell=( 93, 32) sub=-0.651 form=+2.735 err=-2.898
+ reg180 th= 324.14 cell=( 94, 32) sub=-0.628 form=+2.640 err=-3.015
+ reg181 th= 325.90 cell=( 94, 33) sub=-0.598 form=+2.513 err=+3.112
+ reg182 th= 326.95 cell=( 95, 33) sub=-0.577 form=+2.427 err=+3.005
+ reg183 th= 328.71 cell=( 95, 34) sub=-0.547 form=+2.297 err=+2.844
+ reg184 th= 330.47 cell=( 95, 35) sub=-0.514 form=+2.161 err=+2.675
+ reg185 th= 331.52 cell=( 96, 35) sub=-0.496 form=+2.085 err=+2.581
+ reg186 th= 333.63 cell=( 96, 36) sub=-0.463 form=+1.947 err=+2.411
+ reg187 th= 336.09 cell=( 97, 37) sub=-0.414 form=+1.741 err=+2.155
+ reg188 th= 338.20 cell=( 97, 38) sub=-0.381 form=+1.598 err=+1.978
+ reg189 th= 339.96 cell=( 97, 39) sub=-0.346 form=+1.451 err=+1.797
+ reg190 th= 341.02 cell=( 98, 39) sub=-0.333 form=+1.399 err=+1.732
+ reg191 th= 342.77 cell=( 98, 40) sub=-0.299 form=+1.254 err=+1.553
+ reg192 th= 345.23 cell=( 98, 41) sub=-0.263 form=+1.104 err=+1.367
+ reg193 th= 347.34 cell=( 98, 42) sub=-0.227 form=+0.952 err=+1.179
+ reg194 th= 348.75 cell=( 98, 43) sub=-0.190 form=+0.798 err=+0.988
+ reg195 th= 349.80 cell=( 99, 43) sub=-0.183 form=+0.769 err=+0.952
+ reg196 th= 351.56 cell=( 99, 44) sub=-0.147 form=+0.618 err=+0.765
+ reg197 th= 353.67 cell=( 99, 45) sub=-0.110 form=+0.465 err=+0.575
+ reg198 th= 355.78 cell=( 99, 46) sub=-0.074 form=+0.311 err=+0.385
+ reg199 th= 357.89 cell=( 99, 47) sub=-0.037 form=+0.155 err=+0.192
+ reg200 th= 359.30 cell=( 99, 48) sub=-0.000 form=-0.000 err=+0.000
+====================================================================== FORM f OPTIC sector detail
+ reg155 th= 280.20 cell=( 77, 21) sub=-1.388 form=-1.388 err=+0.000
+ reg156 th= 281.25 cell=( 77, 22) sub=-1.381 form=-1.380 err=+0.000
+ reg157 th= 282.66 cell=( 78, 22) sub=-1.344 form=-1.344 err=-0.000
+ reg158 th= 284.77 cell=( 79, 22) sub=-1.308 form=-1.308 err=+0.000
+ reg159 th= 287.23 cell=( 80, 22) sub=-1.272 form=-1.272 err=-0.000
+ reg160 th= 288.98 cell=( 81, 22) sub=-1.238 form=-1.238 err=-0.000
+ reg161 th= 290.04 cell=( 81, 23) sub=-1.225 form=-1.225 err=-0.001
+ reg162 th= 291.80 cell=( 82, 23) sub=-1.190 form=-1.284 err=-0.094
+ reg163 th= 293.91 cell=( 83, 23) sub=-1.156 form=-1.427 err=-0.271
+ reg164 th= 296.37 cell=( 84, 24) sub=-1.107 form=-1.634 err=-0.527
+ reg165 th= 298.48 cell=( 85, 24) sub=-1.074 form=-1.772 err=-0.698
+ reg166 th= 299.53 cell=( 85, 25) sub=-1.056 form=-1.847 err=-0.790
+ reg167 th= 301.29 cell=( 86, 25) sub=-1.024 form=-1.982 err=-0.958
+ reg168 th= 303.05 cell=( 87, 25) sub=-0.993 form=-2.113 err=-1.120
+ reg169 th= 304.10 cell=( 87, 26) sub=-0.973 form=-2.199 err=-1.226
+ reg170 th= 305.86 cell=( 88, 26) sub=-0.942 form=-2.326 err=-1.384
+ reg171 th= 307.27 cell=( 88, 27) sub=-0.919 form=-2.421 err=-1.501
+ reg172 th= 309.02 cell=( 89, 27) sub=-0.890 form=-2.544 err=-1.654
+ reg173 th= 311.84 cell=( 90, 28) sub=-0.838 form=-2.764 err=-1.926
+ reg174 th= 313.59 cell=( 91, 28) sub=-0.810 form=-2.877 err=-2.066
+ reg175 th= 315.00 cell=( 91, 29) sub=-0.785 form=-2.984 err=-2.199
+ reg176 th= 316.41 cell=( 92, 29) sub=-0.760 form=-3.093 err=-2.333
+ reg177 th= 318.16 cell=( 92, 30) sub=-0.733 form=+3.078 err=-2.472
+ reg178 th= 320.98 cell=( 93, 31) sub=-0.680 form=+2.859 err=-2.744
+ reg179 th= 322.73 cell=( 93, 32) sub=-0.651 form=+2.735 err=-2.898
+ reg180 th= 324.14 cell=( 94, 32) sub=-0.628 form=+2.641 err=-3.014
+ reg181 th= 325.90 cell=( 94, 33) sub=-0.598 form=+2.513 err=+3.111
+ reg182 th= 326.95 cell=( 95, 33) sub=-0.577 form=+2.428 err=+3.005
+ reg183 th= 328.71 cell=( 95, 34) sub=-0.547 form=+2.297 err=+2.844
+ reg184 th= 330.47 cell=( 95, 35) sub=-0.514 form=+2.160 err=+2.675
+ reg185 th= 331.52 cell=( 96, 35) sub=-0.496 form=+2.085 err=+2.581
+ reg186 th= 333.63 cell=( 96, 36) sub=-0.463 form=+1.947 err=+2.411
+ reg187 th= 336.09 cell=( 97, 37) sub=-0.414 form=+1.740 err=+2.155
+ reg188 th= 338.20 cell=( 97, 38) sub=-0.381 form=+1.598 err=+1.979
+ reg189 th= 339.96 cell=( 97, 39) sub=-0.346 form=+1.452 err=+1.798
+ reg190 th= 341.02 cell=( 98, 39) sub=-0.333 form=+1.400 err=+1.733
+ reg191 th= 342.77 cell=( 98, 40) sub=-0.299 form=+1.254 err=+1.553
+ reg192 th= 345.23 cell=( 98, 41) sub=-0.263 form=+1.105 err=+1.367
+ reg193 th= 347.34 cell=( 98, 42) sub=-0.227 form=+0.953 err=+1.179
+ reg194 th= 348.75 cell=( 98, 43) sub=-0.190 form=+0.798 err=+0.988
+ reg195 th= 349.80 cell=( 99, 43) sub=-0.183 form=+0.769 err=+0.952
+ reg196 th= 351.56 cell=( 99, 44) sub=-0.147 form=+0.617 err=+0.764
+ reg197 th= 353.67 cell=( 99, 45) sub=-0.110 form=+0.465 err=+0.575
+ reg198 th= 355.78 cell=( 99, 46) sub=-0.074 form=+0.310 err=+0.384
+ reg199 th= 357.89 cell=( 99, 47) sub=-0.037 form=+0.155 err=+0.192
+ reg200 th= 359.30 cell=( 99, 48) sub=-0.000 form=-0.000 err=+0.000
+====================================================================== FORM c PROFILE beta design
+linear h vs unwrapped theta: h = 637.43 + 18.8244*theta_rad (period slope nm/rad; 240nm/2pi=38.2)
+height min/max evidenced line: 600.0 793.5
+edges >50nm: []
+ edge 0 (99, 48) -> (99, 49) dh 1.0 ev evidenced
+ edge 199 (99, 47) -> (99, 48) dh -5.5 ev evidenced
+====================================================================== FORM f PROFILE beta design
+linear h vs unwrapped theta: h = 635.51 + 19.0860*theta_rad (period slope nm/rad; 240nm/2pi=38.2)
+height min/max evidenced line: 600.0 793.5
+edges >50nm: []
+ edge 0 (99, 48) -> (99, 49) dh 1.0 ev evidenced
+ edge 199 (99, 47) -> (99, 48) dh -6.0 ev evidenced
+missing edge indices min/max/count: 56 86 31

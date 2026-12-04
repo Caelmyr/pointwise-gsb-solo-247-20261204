@@ -1,0 +1,42 @@
+{
+ "b": {
+  "result_id": "run-bdb2faaf8b5fa7bc0bb2dd32124f",
+  "label": "收件核验·ring-form-b·Adjacent-phase-slopes（判退：键槽外未授权240nm台阶）",
+  "saved_at": "2026-12-04T13:46:56+00:00",
+  "disagree_h": 0,
+  "disagree_v": 0,
+  "note_len": 226
+ },
+ "c": {
+  "result_id": "run-8d7bb9f8f6352ba9f20e5c766e6b",
+  "label": "收件核验·ring-form-c·Adjacent-phase-slopes（β机械连续/让步扇：不符α本单）",
+  "saved_at": "2026-12-04T13:46:57+00:00",
+  "disagree_h": 0,
+  "disagree_v": 7,
+  "note_len": 180
+ },
+ "d": {
+  "result_id": "run-087b6a466b272036d3ab435fe24d",
+  "label": "收件核验·ring-form-d·Adjacent-phase-slopes（判退：两处错缝台阶）",
+  "saved_at": "2026-12-04T13:46:57+00:00",
+  "disagree_h": 0,
+  "disagree_v": 7,
+  "note_len": 175
+ },
+ "e": {
+  "result_id": "run-45dbfa26f3be36457bcd17b32622",
+  "label": "收件核验·ring-form-e·Adjacent-phase-slopes（待补：西弧56边原罩缺证）",
+  "saved_at": "2026-12-04T13:46:57+00:00",
+  "disagree_h": 0,
+  "disagree_v": 0,
+  "note_len": 183
+ },
+ "f": {
+  "result_id": "run-371eacc66120a0600e6757f84fb5",
+  "label": "收件核验·ring-form-f·Adjacent-phase-slopes（待补/不符α：南弧31边缺证）",
+  "saved_at": "2026-12-04T13:46:57+00:00",
+  "disagree_h": 0,
+  "disagree_v": 7,
+  "note_len": 160
+ }
+}

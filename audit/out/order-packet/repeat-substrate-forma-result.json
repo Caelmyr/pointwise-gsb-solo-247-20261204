@@ -1,0 +1,538 @@
+{
+ "id": "run-da2714e71520165169a49342498b",
+ "operation": "repeat",
+ "capture_id": "cap-ff325b6d5c9ea3d84832c2a82cb3",
+ "repeat_capture_id": "cap-df7d78be59de8a0087a0c7b5b906",
+ "status": "preview",
+ "created_at": "2026-12-04T13:44:27+00:00",
+ "touched_at": "2026-12-04T13:44:27+00:00",
+ "saved_at": null,
+ "label": null,
+ "notes": null,
+ "archive_kind": null,
+ "sha256": "b17a5a9a65b4695987c3d9dfb2522657a7afbe7a1bb8cc7e1cee553d72c11380",
+ "options": {
+  "return_turn_id": "normal-sense",
+  "roi": [
+   34,
+   10,
+   111,
+   87
+  ],
+  "turn_id": "normal-sense"
+ },
+ "result": {
+  "format": "talbotscatter-analysis/1",
+  "operation": "repeat",
+  "algorithm_version": "talbotscatter-fringe/1.0",
+  "input_sha256": [
+   "ff325b6d5c9ea3d84832c2a82cb35bb4023acc418c4ea0b26c077276530d6a4e",
+   "df7d78be59de8a0087a0c7b5b906ff4298760556659a3a760f078ed75400e863"
+  ],
+  "options": {
+   "return_turn_id": "normal-sense",
+   "roi": [
+    34,
+    10,
+    111,
+    87
+   ],
+   "turn_id": "normal-sense"
+  },
+  "summary": {
+   "acquisition_provenance": [
+    "synthetic",
+    "synthetic"
+   ],
+   "channels": {
+    "phase": {
+     "above_declared_limit": 0,
+     "absolute_difference_statistics": {
+      "maximum": 0.0019357970181022033,
+      "mean": 0.00039383936692964655,
+      "median": 0.0003303388836424226,
+      "minimum": 3.2611425382356174e-07,
+      "p95": 0.00097786392422885,
+      "rms": 0.0004962663487662939
+     },
+     "below_or_equal_to_declared_limit": 3624,
+     "declared_limit": 0.06,
+     "difference_statistics": {
+      "maximum": 0.0019357970181022033,
+      "mean": -1.7180682973900526e-05,
+      "median": -1.6512416298297694e-05,
+      "minimum": -0.0017332864882955157,
+      "p95": 0.0008013574172348602,
+      "rms": 0.0004962663487662939
+     },
+     "exceeds_three_fit_noise_estimates": 0,
+     "first": {
+      "estimated_error_p95": 0.0010610798763415995,
+      "mean_error_estimate": 0.0010505061322662226,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 3.141590606234826,
+       "mean": -0.003453789304872544,
+       "median": -5.949827469472469e-05,
+       "minimum": -3.141544916178903,
+       "p95": 2.819902939908705,
+       "rms": 1.8138920422087357
+      }
+     },
+     "second": {
+      "estimated_error_p95": 0.0010611007244968036,
+      "mean_error_estimate": 0.0010505029736754884,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 3.1415796279226322,
+       "mean": 0.0034641131326609126,
+       "median": 0.00024574279284572063,
+       "minimum": -3.141585496548406,
+       "p95": 2.8308673778171562,
+       "rms": 1.8138957104974955
+      }
+     },
+     "support_comparison": {
+      "both": 3624,
+      "first_only": 0,
+      "neither": 2305,
+      "second_only": 0
+     },
+     "unit": "rad"
+    },
+    "scatter": {
+     "above_declared_limit": 0,
+     "absolute_difference_statistics": {
+      "maximum": 0.0018354247391130871,
+      "mean": 0.00037036576786621814,
+      "median": 0.0003100856394688793,
+      "minimum": 1.534831492361376e-07,
+      "p95": 0.0009224103781014846,
+      "rms": 0.0004668312891120145
+     },
+     "below_or_equal_to_declared_limit": 3624,
+     "declared_limit": 0.05,
+     "difference_statistics": {
+      "maximum": 0.0018354247391130871,
+      "mean": -6.961499829549422e-06,
+      "median": -1.4139549842070442e-05,
+      "minimum": -0.0017446519985163523,
+      "p95": 0.0007613205058080409,
+      "rms": 0.0004668312891120145
+     },
+     "exceeds_three_fit_noise_estimates": 0,
+     "first": {
+      "estimated_error_p95": 0.0010673748177205057,
+      "mean_error_estimate": 0.0010506321959637837,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 0.0010988693262252074,
+       "mean": -1.8828599424439028e-06,
+       "median": -2.4215905078421593e-06,
+       "minimum": -0.0011883231058308073,
+       "p95": 0.0005435846131323299,
+       "rms": 0.00032682073009001516
+      }
+     },
+     "second": {
+      "estimated_error_p95": 0.0010673630665674553,
+      "mean_error_estimate": 0.0010506294360834265,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 0.0012264879326940445,
+       "mean": -8.844359771993323e-06,
+       "median": -7.212408336920974e-06,
+       "minimum": -0.0011854275624490066,
+       "p95": 0.0005189421594118776,
+       "rms": 0.0003233937255110698
+      }
+     },
+     "support_comparison": {
+      "both": 3624,
+      "first_only": 0,
+      "neither": 2305,
+      "second_only": 0
+     },
+     "unit": "−ln ratio"
+    },
+    "transmission": {
+     "above_declared_limit": 0,
+     "absolute_difference_statistics": {
+      "maximum": 0.000688675925313631,
+      "mean": 0.00014855010141098804,
+      "median": 0.00012928498341052697,
+      "minimum": 6.999672885754649e-08,
+      "p95": 0.0003738825097075459,
+      "rms": 0.00018620807218598784
+     },
+     "below_or_equal_to_declared_limit": 3624,
+     "declared_limit": 0.024,
+     "difference_statistics": {
+      "maximum": 0.0006182746142463502,
+      "mean": -2.8827678675738343e-07,
+      "median": 2.349647451049819e-07,
+      "minimum": -0.000688675925313631,
+      "p95": 0.0003035051641267271,
+      "rms": 0.00018620807218598784
+     },
+     "exceeds_three_fit_noise_estimates": 0,
+     "first": {
+      "estimated_error_p95": 0.0001697402498246786,
+      "mean_error_estimate": 0.00016969733688004625,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 1.0004815022214313,
+       "mean": 0.9999971757813545,
+       "median": 0.9999944255618829,
+       "minimum": 0.9996051188200383,
+       "p95": 1.0002081881033766,
+       "rms": 0.9999971841137719
+      }
+     },
+     "second": {
+      "estimated_error_p95": 0.00016974146863447012,
+      "mean_error_estimate": 0.00016969687435133805,
+      "supported_pixels": 3624,
+      "total_pixels": 5929,
+      "value_statistics": {
+       "maximum": 1.0004764692370456,
+       "mean": 0.9999968875045677,
+       "median": 0.9999983968499737,
+       "minimum": 0.9995378048886838,
+       "p95": 1.0002170389459744,
+       "rms": 0.9999968964801307
+      }
+     },
+     "support_comparison": {
+      "both": 3624,
+      "first_only": 0,
+      "neither": 2305,
+      "second_only": 0
+     },
+     "unit": "fraction"
+    }
+   },
+   "common_native_datum": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "fit": {
+    "minimum_steps": 5,
+    "residual_limit": 0.018,
+    "visibility_floor": 0.025
+   },
+   "native_grid": {
+    "datum_id": "annular-datum-2",
+    "detector_id": "optic-head-38",
+    "height": 98,
+    "origin_mm": [
+     0.0,
+     0.0
+    ],
+    "pitch_mm": 0.125,
+    "width": 146
+   },
+   "originals_used": [
+    "covered-1",
+    "covered-2",
+    "covered-3",
+    "empty-1",
+    "empty-2",
+    "empty-3",
+    "empty-4",
+    "empty-5",
+    "empty-6",
+    "empty-7",
+    "empty-8",
+    "specimen-1",
+    "specimen-2",
+    "specimen-3",
+    "specimen-4",
+    "specimen-5",
+    "specimen-6",
+    "specimen-7",
+    "specimen-8"
+   ],
+   "primary_turn": {
+    "angle_deg": 0.0,
+    "empty": [
+     "empty-1",
+     "empty-2",
+     "empty-3",
+     "empty-4",
+     "empty-5",
+     "empty-6",
+     "empty-7",
+     "empty-8"
+    ],
+    "id": "normal-sense",
+    "label": "Operating wavefront sensitivity",
+    "role": "fit",
+    "sensitivity": 1.0,
+    "specimen": [
+     "specimen-1",
+     "specimen-2",
+     "specimen-3",
+     "specimen-4",
+     "specimen-5",
+     "specimen-6",
+     "specimen-7",
+     "specimen-8"
+    ]
+   },
+   "return_originals_used": [
+    "covered-1",
+    "covered-2",
+    "covered-3",
+    "empty-1",
+    "empty-2",
+    "empty-3",
+    "empty-4",
+    "empty-5",
+    "empty-6",
+    "empty-7",
+    "empty-8",
+    "specimen-1",
+    "specimen-2",
+    "specimen-3",
+    "specimen-4",
+    "specimen-5",
+    "specimen-6",
+    "specimen-7",
+    "specimen-8"
+   ],
+   "return_turn": {
+    "angle_deg": 0.0,
+    "empty": [
+     "empty-1",
+     "empty-2",
+     "empty-3",
+     "empty-4",
+     "empty-5",
+     "empty-6",
+     "empty-7",
+     "empty-8"
+    ],
+    "id": "normal-sense",
+    "label": "Operating wavefront sensitivity",
+    "role": "fit",
+    "sensitivity": 1.0,
+    "specimen": [
+     "specimen-1",
+     "specimen-2",
+     "specimen-3",
+     "specimen-4",
+     "specimen-5",
+     "specimen-6",
+     "specimen-7",
+     "specimen-8"
+    ]
+   },
+   "roi": [
+    34,
+    10,
+    111,
+    87
+   ],
+   "support_classes": {
+    "0": "Neither",
+    "1": "Primary only",
+    "2": "Return only",
+    "3": "Both"
+   }
+  },
+  "layers": [
+   {
+    "id": "delta-transmission",
+    "title": "Return change · Normalized transmission",
+    "unit": "fraction",
+    "palette": "diverging",
+    "display_min": -0.024,
+    "display_max": 0.024,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.000688675925313631,
+     "maximum": 0.0006182746142463502,
+     "mean": -2.8827678675738343e-07,
+     "median": 2.349647451049819e-07,
+     "p95": 0.0003035051641267271,
+     "rms": 0.00018620807218598784
+    }
+   },
+   {
+    "id": "marked-transmission",
+    "title": "Above limit · Normalized transmission",
+    "unit": "class",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 1.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "rms": 0.0
+    }
+   },
+   {
+    "id": "delta-phase",
+    "title": "Return change · Wrapped differential phase",
+    "unit": "rad",
+    "palette": "diverging",
+    "display_min": -0.06,
+    "display_max": 0.06,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.0017332864882955157,
+     "maximum": 0.0019357970181022033,
+     "mean": -1.7180682973900526e-05,
+     "median": -1.6512416298297694e-05,
+     "p95": 0.0008013574172348602,
+     "rms": 0.0004962663487662939
+    }
+   },
+   {
+    "id": "marked-phase",
+    "title": "Above limit · Wrapped differential phase",
+    "unit": "class",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 1.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "rms": 0.0
+    }
+   },
+   {
+    "id": "delta-scatter",
+    "title": "Return change · Relative visibility loss",
+    "unit": "−ln ratio",
+    "palette": "diverging",
+    "display_min": -0.05,
+    "display_max": 0.05,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": -0.0017446519985163523,
+     "maximum": 0.0018354247391130871,
+     "mean": -6.961499829549422e-06,
+     "median": -1.4139549842070442e-05,
+     "p95": 0.0007613205058080409,
+     "rms": 0.0004668312891120145
+    }
+   },
+   {
+    "id": "marked-scatter",
+    "title": "Above limit · Relative visibility loss",
+    "unit": "class",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 1.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 3624,
+    "pixels_unavailable": 10684,
+    "gap_counts_by_reason": {
+     "1": 10684,
+     "4": 692,
+     "512": 8379,
+     "16384": 10684
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "rms": 0.0
+    }
+   },
+   {
+    "id": "support-comparison",
+    "title": "Common and separate specimen support",
+    "unit": "class",
+    "palette": "zones",
+    "display_min": 0.0,
+    "display_max": 3.0,
+    "width": 146,
+    "height": 98,
+    "pixels_supported": 5929,
+    "pixels_unavailable": 8379,
+    "gap_counts_by_reason": {
+     "512": 8379
+    },
+    "statistics": {
+     "minimum": 0.0,
+     "maximum": 3.0,
+     "mean": 1.8336987687637039,
+     "median": 3.0,
+     "p95": 3.0,
+     "rms": 2.345441601552064
+    }
+   }
+  ]
+ }
+}
